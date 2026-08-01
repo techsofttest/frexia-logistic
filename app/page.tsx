@@ -1,4 +1,3 @@
-import Navigation from "./components/global/Navigation";
 import Hero from "./components/home/Hero";
 import WhyChooseUs from "./components/home/WhyChooseUs";
 import GlobalReach from "./components/home/GlobalReach";
@@ -13,8 +12,7 @@ import GetInTouch from "./components/home/GetInTouch";
 
 export default function Home() {
   return (
-    <main className="flex flex-col min-h-screen w-full bg-white font-sans">
-      <Navigation />
+    <main className="flex flex-col min-h-screen w-full bg-white font-sans overflow-x-hidden">
       <Hero />
       <WhyChooseUs />
       <GlobalReach />

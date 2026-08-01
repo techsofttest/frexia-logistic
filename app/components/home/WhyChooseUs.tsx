@@ -25,6 +25,7 @@ export default function WhyChooseUs() {
           src="/bg-shape/arrows.png"
           alt="Growth Arrows Background"
           fill
+          sizes="400px"
           className="object-contain"
         />
       </div>
@@ -35,7 +36,7 @@ export default function WhyChooseUs() {
             Why Choose <span className="italic text-frexia-orange">Us</span>
           </h2>
           <div className="relative h-[450px] w-full mb-6">
-            <Image src="/warehouse/warehouse-png1.png" alt="Logistics Experts" fill className="object-cover" />
+            <Image src="/warehouse/warehouse-png1.png" alt="Logistics Experts" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
           </div>
         </div>
         <div className="w-full md:w-1/2 flex flex-col justify-center">

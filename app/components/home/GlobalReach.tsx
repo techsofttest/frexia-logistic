@@ -32,6 +32,7 @@ export default function GlobalReach() {
                   src={perk.icon}
                   alt={perk.name}
                   fill
+                  sizes="80px"
                   className="object-contain"
                 />
               </div>

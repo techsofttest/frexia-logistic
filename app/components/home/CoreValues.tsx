@@ -1,16 +1,27 @@
+"use client";
+
 import Image from "next/image";
+import { motion } from "framer-motion";
 import Button from "../ui/Button";
 
 export default function CoreValues() {
   return (
     <section className="relative w-full py-40 px-16 md:px-32 text-white">
-      <div className="absolute inset-0 z-0">
-        <Image
-          src="/banner/b3.jpg"
-          alt="Safety and Integrity"
-          fill
-          className="object-cover"
-        />
+      <div className="absolute inset-0 z-0 overflow-hidden">
+        <motion.div
+          initial={{ scale: 1.15 }}
+          animate={{ scale: 1 }}
+          transition={{ duration: 8, ease: "easeOut" }}
+          className="w-full h-full relative"
+        >
+          <Image
+            src="/banner/b3.jpg"
+            alt="Safety and Integrity"
+            fill
+            sizes="100vw"
+            className="object-cover"
+          />
+        </motion.div>
         <div className="absolute inset-0 bg-frexia-dark/80"></div>
       </div>
 
