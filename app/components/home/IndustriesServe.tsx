@@ -71,13 +71,18 @@ export default function IndustriesServe() {
   }, [slides.length]);
 
   return (
-    <section className="relative w-full py-16 overflow-hidden bg-gray-100 text-white">
+    <section className="relative w-full py-10 overflow-hidden bg-gray-100 text-white">
       {/* Background Shape: 70% width on desktop, positioned on the right */}
       <div className="absolute right-0 top-0 bottom-0 w-full md:w-[70%] bg-[#D64E01] md:rounded-l-[3rem] z-0"></div>
 
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16 px-16 md:px-32 relative z-10">
         {/* Left Column: Carousel (transparent PNGs, relative positioning) */}
-        <div className="w-full md:w-1/2 relative h-[500px] flex items-center justify-center z-10">
+        <div className="w-full md:w-1/2 relative h-[420px] flex items-center justify-center z-10">
+          {/* White Gradient Spotlight Circle behind images */}
+          <div
+            className="absolute -right-8 w-[340px] h-[340px] rounded-full pointer-events-none z-0 opacity-70 bg-gradient-to-b from-white to-transparent"
+          />
+
           {slides.map((slide, idx) => (
             <div
               key={slide.src}
@@ -99,12 +104,12 @@ export default function IndustriesServe() {
         </div>
 
         {/* Right Column: Text Content */}
-        <div className="w-full md:w-1/2 flex flex-col justify-center text-white z-10 min-h-[350px]">
+        <div className="w-full md:w-1/2 flex flex-col justify-center text-white z-10 min-h-[300px]">
           <h2 className="font-heading font-bold text-xs md:text-sm tracking-widest uppercase text-orange-200 mb-6">
             Industries We <span className="italic text-white">Serve</span>
           </h2>
 
-          <div className="h-64 flex flex-col justify-start">
+          <div className="min-h-[200px] flex flex-col justify-start">
             <h3 className="font-heading font-bold text-4xl md:text-5xl mb-4 text-white leading-tight">
               {slides[currentSlide].title}
             </h3>

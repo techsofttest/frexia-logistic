@@ -32,7 +32,7 @@ export default function WhyChooseUs() {
 
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16 relative z-10">
         <div className="w-full md:w-1/2">
-          <h2 className="font-heading font-semibold text-4xl mb-6">
+          <h2 className="font-heading font-bold text-5xl mb-6 uppercase">
             Why Choose <span className="italic text-frexia-orange">Us</span>
           </h2>
           <div className="relative h-[450px] w-full mb-6">

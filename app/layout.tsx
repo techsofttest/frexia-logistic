@@ -4,6 +4,7 @@ import "./globals.css";
 import Footer from "./components/global/Footer";
 import Navigation from "./components/global/Navigation";
 import ContactIsland from "./components/global/ContactIsland";
+import LoadingScreen from "./components/global/LoadingScreen";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -31,6 +32,7 @@ export default function RootLayout({
       className={`${inter.variable} ${montserrat.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        <LoadingScreen />
         <Navigation />
         {children}
         <ContactIsland />

@@ -37,7 +37,7 @@ export default function Blog() {
       <div className="max-w-7xl mx-auto">
         <h4 className="text-xs font-semibold tracking-widest text-gray-500 mb-2 uppercase">Updates</h4>
         <div className="flex justify-between items-end mb-12">
-          <h2 className="font-heading font-semibold text-4xl text-frexia-dark">
+          <h2 className="font-heading font-bold text-5xl text-frexia-dark uppercase">
             What's New at <span className="italic text-frexia-orange">Frexia</span>
           </h2>
           <div className="flex items-center gap-2 font-semibold hover:text-frexia-orange transition-colors cursor-pointer">
@@ -50,25 +50,25 @@ export default function Blog() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {articles.map((article) => (
-            <div key={article.id} className="flex flex-col gap-4">
-              {/* Image on Top with Rounded Corners */}
-              <div className="relative h-64 w-full rounded-2xl overflow-hidden shadow-md">
+            <div key={article.id} className="flex flex-col bg-white rounded-3xl overflow-hidden transition-all duration-300 group cursor-pointer shadow-sm hover:shadow-lg border border-gray-150">
+              {/* Image on Top (flush with edges) */}
+              <div className="relative h-56 w-full">
                 <Image
                   src={article.image}
                   alt={article.title}
                   fill
                   sizes="(max-width: 768px) 100vw, 33vw"
-                  className="object-cover"
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
               {/* Content Below */}
-              <div className="px-1">
-                <div className="flex items-center gap-2 text-xs font-bold mb-3">
+              <div className="p-6 flex flex-col gap-3">
+                <div className="flex items-center gap-2 text-xs font-bold">
                   <span className="bg-frexia-dark text-white px-2 py-0.5 rounded text-[11px] font-extrabold">{article.category}</span>
-                  <span className="text-gray-650 font-medium">{article.date}</span>
+                  <span className="text-gray-550 font-medium">{article.date}</span>
                 </div>
-                <h3 className="font-heading font-semibold text-lg mb-3 line-clamp-2 hover:text-frexia-orange transition-colors cursor-pointer text-frexia-dark">{article.title}</h3>
-                <p className="text-sm text-gray-700 line-clamp-3 leading-relaxed">{article.summary}</p>
+                <h3 className="font-heading font-bold text-lg line-clamp-2 transition-colors group-hover:text-frexia-orange text-frexia-dark leading-snug">{article.title}</h3>
+                <p className="text-sm text-gray-600 line-clamp-3 leading-relaxed">{article.summary}</p>
               </div>
             </div>
           ))}

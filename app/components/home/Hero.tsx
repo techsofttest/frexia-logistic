@@ -8,9 +8,9 @@ export default function Hero() {
     <section className="relative w-full pt-40 pb-32 px-8 md:px-16 flex flex-col md:flex-row bg-frexia-dark text-white min-h-[90vh] items-center">
       <div className="absolute inset-0 w-full h-full z-0 overflow-hidden">
         <motion.div
-          initial={{ scale: 1.15 }}
-          animate={{ scale: 1 }}
-          transition={{ duration: 8, ease: "easeOut" }}
+          initial={{ scale: 1 }}
+          animate={{ scale: 1.12 }}
+          transition={{ duration: 15, ease: "easeInOut", repeat: Infinity, repeatType: "reverse" }}
           className="w-full h-full relative"
         >
           <Image

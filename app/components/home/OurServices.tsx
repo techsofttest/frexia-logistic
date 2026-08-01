@@ -34,7 +34,7 @@ export default function OurServices() {
         {/* Header (Above the Cards) */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-6">
           <div className="max-w-2xl">
-            <h2 className="font-heading font-semibold text-4xl mb-6">
+            <h2 className="font-heading font-bold text-5xl mb-6 uppercase">
               Our <span className="italic text-frexia-orange">Services</span>
             </h2>
             <p className="text-gray-700 text-lg leading-relaxed">
@@ -68,21 +68,21 @@ export default function OurServices() {
                 key={service.name}
                 className="embla__slide flex-[0_0_100%] sm:flex-[0_0_50%] md:flex-[0_0_33.333%] pl-6 min-w-0"
               >
-                <div className="flex flex-col gap-4">
-                  {/* Image on Top with Rounded Corners */}
-                  <div className="relative h-64 rounded-2xl overflow-hidden">
+                <div className="flex flex-col bg-white rounded-3xl overflow-hidden transition-all duration-300 group cursor-pointer shadow-sm hover:shadow-lg border border-gray-150">
+                  {/* Image on Top (flush with edges) */}
+                  <div className="relative h-56 w-full">
                     <Image
                       src={service.image}
                       alt={service.name}
                       fill
                       sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, 33vw"
-                      className="object-cover"
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                   </div>
                   {/* Content Below */}
-                  <div className="text-frexia-dark px-1">
-                    <h3 className="font-heading font-semibold text-xl mb-2">{service.name}</h3>
-                    <p className="text-sm text-gray-700 leading-relaxed">{service.desc}</p>
+                  <div className="text-frexia-dark p-6 flex flex-col gap-2">
+                    <h3 className="font-heading font-bold text-xl transition-colors group-hover:text-frexia-orange">{service.name}</h3>
+                    <p className="text-sm text-gray-600 leading-relaxed">{service.desc}</p>
                   </div>
                 </div>
               </div>

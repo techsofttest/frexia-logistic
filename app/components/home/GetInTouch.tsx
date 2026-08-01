@@ -10,9 +10,9 @@ export default function GetInTouch() {
       {/* Full background image */}
       <div className="absolute inset-0 z-0 overflow-hidden">
         <motion.div
-          initial={{ scale: 1.15 }}
-          animate={{ scale: 1 }}
-          transition={{ duration: 8, ease: "easeOut" }}
+          initial={{ scale: 1 }}
+          animate={{ scale: 1.12 }}
+          transition={{ duration: 15, ease: "easeInOut", repeat: Infinity, repeatType: "reverse" }}
           className="w-full h-full relative"
         >
           <Image src="/banner/b2.jpg" alt="Get In Touch Background" fill sizes="100vw" className="object-cover" />

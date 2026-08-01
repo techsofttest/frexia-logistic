@@ -7,7 +7,7 @@ export default function MissionTech() {
       {/* Mission Statement */}
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16 w-full">
         <div className="w-full md:w-1/2">
-          <h2 className="font-heading font-semibold text-4xl mb-6">
+          <h2 className="font-heading font-bold text-5xl mb-6 uppercase">
             Our Mission & <span className="italic text-frexia-orange">Vision</span>
           </h2>
           <p className="text-gray-700 mb-8 text-lg">
@@ -21,13 +21,18 @@ export default function MissionTech() {
           </div>
         </div>
         <div className="w-full md:w-1/2 relative h-[380px]">
-          <Image
-            src="/mission-vision/mission-vision.png"
-            alt="Our Mission and Vision"
-            fill
-            sizes="(max-width: 768px) 100vw, 50vw"
-            className="object-cover"
-          />
+          {/* Orange solid circle behind the image */}
+          <div className="absolute -top-4 right-14 w-[320px] h-[320px] rounded-full bg-gradient-to-b from-[#D64E01] to-transparent z-0 pointer-events-none"></div>
+
+          <div className="relative w-full h-full z-10 overflow-hidden">
+            <Image
+              src="/mission-vision/mission-vision.png"
+              alt="Our Mission and Vision"
+              fill
+              sizes="(max-width: 768px) 100vw, 50vw"
+              className="object-cover"
+            />
+          </div>
         </div>
       </div>
 
@@ -35,7 +40,7 @@ export default function MissionTech() {
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row-reverse items-center gap-16 w-full">
         {/* Content Column (w-full md:w-[42%]) */}
         <div className="w-full md:w-[42%]">
-          <h2 className="font-heading font-semibold text-4xl mb-6">
+          <h2 className="font-heading font-bold text-5xl mb-6 uppercase">
             Technology Powering <span className="italic text-frexia-orange">Efficiency</span>
           </h2>
           <p className="text-gray-700 mb-8 text-lg">
