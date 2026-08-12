@@ -121,7 +121,7 @@ export default function WhyChooseUs() {
     <section className="bg-white text-frexia-dark w-full">
       {/* Stats Banner */}
       <div className="bg-frexia-blue w-full py-8">
-        <div className="max-w-7xl mx-auto px-8 md:px-16 grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div className="max-w-7xl mx-auto px-16 md:px-24 grid grid-cols-2 md:grid-cols-4 gap-6">
           {[
             { value: "150+", label: "Countries Served" },
             { value: "500+", label: "Happy Clients" },
@@ -137,7 +137,7 @@ export default function WhyChooseUs() {
       </div>
 
       {/* Why Choose Us — two-column */}
-      <div className="max-w-7xl mx-auto px-8 md:px-16 py-20 flex flex-col md:flex-row items-center gap-16">
+      <div className="max-w-7xl mx-auto px-16 md:px-24 py-20 flex flex-col md:flex-row items-center gap-16">
         {/* Left: image */}
         <div className="w-full md:w-1/2 relative">
           <div className="relative h-[460px] w-full rounded-2xl overflow-hidden">
@@ -190,17 +190,17 @@ export default function WhyChooseUs() {
           {sidebarFeatures.map((feature) => (
             <div
               key={feature.title}
-              className="flex flex-col items-center text-center gap-4 px-10 py-10 hover:bg-white/10 transition-colors duration-300 cursor-pointer group"
+              className="flex flex-col items-center text-center gap-4 px-10 py-12 hover:bg-white/10 transition-colors duration-300 cursor-pointer group"
             >
               {/* Icon circle */}
-              <div className="w-14 h-14 rounded-full border-2 border-white/30 text-white flex items-center justify-center group-hover:border-white group-hover:bg-white/10 transition-all duration-300">
+              <div className="w-16 h-16 rounded-full border-2 border-white/30 text-white flex items-center justify-center group-hover:border-white group-hover:bg-white/10 transition-all duration-300 shrink-0">
                 {feature.icon}
               </div>
               <div>
-                <h3 className="font-heading font-bold text-base text-white mb-2 group-hover:text-blue-200 transition-colors">
+                <h3 className="font-heading font-bold text-lg text-white mb-2.5 group-hover:text-blue-200 transition-colors">
                   {feature.title}
                 </h3>
-                <p className="text-white text-xs leading-relaxed">{feature.desc}</p>
+                <p className="text-white text-sm leading-relaxed max-w-xs">{feature.desc}</p>
               </div>
             </div>
           ))}
@@ -211,13 +211,13 @@ export default function WhyChooseUs() {
       <div className="w-full">
         <div className="w-full grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 divide-x divide-white/15 border-t border-white/15 items-stretch bg-frexia-blue">
           {bottomFeatures.map((item) => (
-            <div key={item.title} className="flex items-center gap-4 bg-frexia-blue text-white p-6 rounded-none hover:bg-blue-700 transition-all duration-300 text-left">
-              <div className="w-10 h-10 rounded-full bg-white/15 text-white flex items-center justify-center shrink-0 border border-white/10">
+            <div key={item.title} className="flex items-center gap-4 bg-frexia-blue text-white p-8 rounded-none hover:bg-blue-700 transition-all duration-300 text-left">
+              <div className="w-12 h-12 rounded-full bg-white/15 text-white flex items-center justify-center shrink-0 border border-white/10">
                 {item.icon}
               </div>
               <div className="flex flex-col">
-                <h5 className="font-heading font-bold text-[11px] text-white tracking-wider uppercase leading-tight">{item.title}</h5>
-                <p className="text-blue-100 text-[11px] mt-1 leading-snug">{item.desc}</p>
+                <h5 className="font-heading font-bold text-xs text-white tracking-wider uppercase leading-tight">{item.title}</h5>
+                <p className="text-white text-xs mt-1.5 leading-snug">{item.desc}</p>
               </div>
             </div>
           ))}

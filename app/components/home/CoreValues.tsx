@@ -59,7 +59,7 @@ const coreValues = [
 
 export default function CoreValues() {
   return (
-    <section className="bg-gray-50 text-frexia-dark w-full py-20 px-8 md:px-16">
+    <section className="bg-gray-50 text-frexia-dark w-full py-20 px-16 md:px-24">
       <div className="max-w-7xl mx-auto">
         {/* Section header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
@@ -73,20 +73,20 @@ export default function CoreValues() {
         </div>
 
         {/* Values grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {coreValues.map((value) => (
             <div
               key={value.title}
-              className="bg-white rounded-xl p-8 border border-gray-100 hover:border-frexia-blue/20 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group cursor-pointer flex flex-col gap-5"
+              className="bg-white rounded-2xl p-8 border border-gray-100 shadow-xl hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 group cursor-pointer flex flex-col gap-6"
             >
-              <div className="w-16 h-16 rounded-xl bg-frexia-blue-light text-frexia-blue flex items-center justify-center transition-colors duration-300 group-hover:bg-frexia-blue group-hover:text-white">
+              <div className="w-16 h-16 rounded-xl bg-frexia-blue-light text-frexia-blue flex items-center justify-center transition-colors duration-300 group-hover:bg-frexia-blue group-hover:text-white shrink-0">
                 {value.icon}
               </div>
               <div>
-                <h3 className="font-heading font-bold text-xl mb-2 group-hover:text-frexia-blue transition-colors">
+                <h3 className="font-heading font-bold text-2xl text-frexia-dark mb-3 group-hover:text-frexia-blue transition-colors">
                   {value.title}
                 </h3>
-                <p className="text-gray-700 text-sm leading-relaxed">{value.desc}</p>
+                <p className="text-gray-700 text-base leading-relaxed">{value.desc}</p>
               </div>
             </div>
           ))}

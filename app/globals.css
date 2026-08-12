@@ -53,3 +53,59 @@ h6 {
   border-top-left-radius: 3rem;
   border-top-right-radius: 3rem;
 }
+
+/* Telephone shake keyframes */
+@keyframes shake-bell {
+  0%, 100% { transform: rotate(90deg) scale(1); }
+  5%, 15%, 25% { transform: rotate(80deg) scale(1.1); }
+  10%, 20%, 30% { transform: rotate(100deg) scale(1.1); }
+  35% { transform: rotate(90deg) scale(1); }
+}
+
+/* Glow ring keyframes */
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(0, 70, 190, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(0, 70, 190, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(0, 70, 190, 0); }
+}
+
+/* Button horizontal wobble shake keyframes */
+@keyframes shake-button {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-2px); }
+  20%, 40%, 60%, 80% { transform: translateX(2px); }
+}
+
+/* WhatsApp green pulse ring */
+@keyframes pulse-ring-whatsapp {
+  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+  70% { box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+/* Contact Us white pulse ring */
+@keyframes pulse-ring-white {
+  0% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.5); }
+  70% { box-shadow: 0 0 0 10px rgba(255, 255, 255, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0); }
+}
+
+.animate-shake-bell {
+  animation: shake-bell 2.5s infinite ease-in-out;
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2s infinite ease-in-out;
+}
+
+.animate-pulse-ring-whatsapp {
+  animation: pulse-ring-whatsapp 2s infinite ease-in-out;
+}
+
+.animate-pulse-ring-white {
+  animation: pulse-ring-white 2s infinite ease-in-out;
+}
+
+.animate-shake-button {
+  animation: shake-button 4s infinite ease-in-out;
+}

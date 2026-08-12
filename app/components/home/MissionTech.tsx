@@ -36,16 +36,16 @@ export default function MissionTech() {
       {points.map((point) => (
         <div
           key={point.title}
-          className="flex flex-col items-center text-center gap-4 px-8 py-14 hover:bg-white/10 transition-colors duration-300 cursor-pointer group"
+          className="flex flex-col items-center text-center gap-4 px-10 py-16 hover:bg-white/10 transition-colors duration-300 cursor-pointer group"
         >
-          <div className="w-14 h-14 rounded-full border-2 border-white/30 text-white flex items-center justify-center group-hover:border-white group-hover:bg-white/10 transition-all duration-300">
+          <div className="w-16 h-16 rounded-full border-2 border-white/30 text-white flex items-center justify-center group-hover:border-white group-hover:bg-white/10 transition-all duration-300 shrink-0">
             {point.icon}
           </div>
           <div>
-            <h3 className="font-heading font-bold text-base text-white mb-2 group-hover:text-blue-200 transition-colors">
+            <h3 className="font-heading font-bold text-2xl text-white mb-2.5 group-hover:text-blue-200 transition-colors">
               {point.title}
             </h3>
-            <p className="text-white text-xs leading-relaxed max-w-sm mx-auto">{point.text}</p>
+            <p className="text-white text-sm leading-relaxed max-w-xs mx-auto">{point.text}</p>
           </div>
         </div>
       ))}

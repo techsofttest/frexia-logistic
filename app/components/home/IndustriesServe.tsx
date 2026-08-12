@@ -71,7 +71,7 @@ export default function IndustriesServe() {
   }, [slides.length]);
 
   return (
-    <section className="bg-frexia-blue text-white w-full py-20 px-8 md:px-16">
+    <section className="bg-frexia-blue text-white w-full py-20 px-16 md:px-24">
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
         {/* Left: image carousel */}
         <div className="w-full md:w-1/2 relative h-[400px] flex items-center justify-center">

@@ -38,7 +38,7 @@ export default function FAQ() {
   };
 
   return (
-    <section className="bg-white text-frexia-dark w-full py-20 px-8 md:px-16">
+    <section className="bg-white text-frexia-dark w-full py-20 px-16 md:px-24">
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row gap-16 items-start">
         {/* Left: header */}
         <div className="w-full md:w-5/12 md:sticky md:top-32">
@@ -93,8 +93,10 @@ export default function FAQ() {
                     {faq.question}
                   </span>
                 </div>
-                <div className={`shrink-0 transition-transform duration-300 ${openIndex === idx ? "rotate-180" : ""}`}>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" className={openIndex === idx ? "text-frexia-blue" : "text-gray-600"}>
+                <div className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-all duration-300 ${
+                  openIndex === idx ? "bg-frexia-blue text-white rotate-180" : "bg-frexia-blue-light text-frexia-blue"
+                }`}>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3">
                     <path d="m6 9 6 6 6-6" />
                   </svg>
                 </div>

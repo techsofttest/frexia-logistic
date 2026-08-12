@@ -103,7 +103,7 @@ export default function Hero() {
             priority={slide.id === 1}
           />
           {/* Dark gradient overlay — heavier on left for text legibility */}
-          <div className="absolute inset-0 bg-gradient-to-r from-white/85 via-white/30 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/70 via-black/10 to-transparent" />
         </motion.div>
       </AnimatePresence>
 
@@ -111,7 +111,7 @@ export default function Hero() {
       <button
         onClick={prev}
         aria-label="Previous slide"
-        className="absolute left-4 md:left-6 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full  backdrop-blur-sm bg-white text-frexia-blue hover:text-white flex items-center justify-center hover:bg-frexia-blue hover:border-frexia-blue transition-all duration-300 cursor-pointer"
+        className="absolute left-4 md:left-6 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full  backdrop-blur-sm bg-white/10 border border-white/10 text-white hover:text-frexia-blue flex items-center justify-center hover:bg-white transition-all duration-300 cursor-pointer"
       >
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
           <path d="M19 12H5M12 19l-7-7 7-7" />
@@ -122,7 +122,7 @@ export default function Hero() {
       <button
         onClick={next}
         aria-label="Next slide"
-        className="absolute right-4 md:right-6 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full  backdrop-blur-sm text-frexia-blue hover:text-white flex items-center justify-center bg-white hover:bg-frexia-blue hover:border-frexia-blue transition-all duration-300 cursor-pointer"
+        className="absolute right-4 md:right-6 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full  backdrop-blur-sm bg-white/10 border border-white/10 text-white hover:text-frexia-blue flex items-center justify-center bg-white/10 hover:bg-white transition-all duration-300 cursor-pointer"
       >
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
           <path d="M5 12h14M12 5l7 7-7 7" />
@@ -130,10 +130,8 @@ export default function Hero() {
       </button>
 
       {/* ── Main content ── */}
-      <div className="relative z-20 w-full max-w-7xl mx-auto px-16 md:px-24 flex flex-col justify-center py-32 min-h-[92vh]">
-        <div className="w-full md:w-1/2 flex flex-col gap-7">
-
-
+      <div className="relative z-20 w-full max-w-7xl mx-auto px-16 md:px-24 flex items-center justify-start pt-32 pb-20 min-h-[92vh]">
+        <div className="w-full md:w-3/5 flex flex-col gap-6 justify-center">
 
           {/* Headline */}
           <AnimatePresence mode="wait" custom={direction}>
@@ -145,7 +143,7 @@ export default function Hero() {
               animate="center"
               exit="exit"
               transition={{ duration: 0.5, ease: "easeOut", delay: 0.05 }}
-              className="font-heading font-bold text-5xl md:text-[52px] leading-[1.05] tracking-tight text-frexia-blue uppercase whitespace-pre-line"
+              className="font-heading font-black text-4xl md:text-[52px] leading-[1.05] tracking-tight text-white uppercase whitespace-pre-line"
             >
               {slide.title}
             </motion.h1>
@@ -161,7 +159,7 @@ export default function Hero() {
               animate="center"
               exit="exit"
               transition={{ duration: 0.5, ease: "easeOut", delay: 0.1 }}
-              className="text-gray-800 text-base md:text-lg leading-relaxed max-w-md"
+              className="text-blue-100 text-base md:text-lg leading-relaxed max-w-lg font-medium"
             >
               {slide.desc}
             </motion.p>
