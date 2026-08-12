@@ -3,67 +3,88 @@ import Image from "next/image";
 
 export default function Footer() {
   return (
-    <footer className="bg-gray-100 text-gray-700 w-full py-16 px-8 md:px-16 relative z-10">
-      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+    <footer className="bg-frexia-blue-light text-frexia-dark w-full pt-28 pb-20 px-8 md:px-16 relative z-10 overflow-hidden">
+      {/* Brand name faded background fill */}
+      <div className="absolute right-0 bottom-0 select-none pointer-events-none z-0 translate-y-1/4 translate-x-10 opacity-5">
+        <h1 className="font-heading font-black text-[180px] md:text-[300px] leading-none tracking-tighter text-frexia-blue uppercase whitespace-nowrap">
+          FREXIA
+        </h1>
+      </div>
+
+      <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-12 mb-16 relative z-10">
         {/* Column 1: Company Logo & Info */}
         <div className="flex flex-col gap-4">
           <div className="font-heading font-semibold text-2xl tracking-tighter">
             <Image src="/logo/logo2.png" alt="logo" width={200} height={200} className="mb-2" style={{ width: "auto", height: "auto" }} />
           </div>
-          <p className="text-sm text-gray-600 leading-relaxed">
+          <p className="text-sm text-gray-700 leading-relaxed">
             Your trusted global logistics partner delivering reliable, efficient, and custom-tailored supply chain and freight forwarding solutions worldwide.
           </p>
-          <div className="text-xs text-gray-650 mt-2 flex flex-col gap-2 font-medium">
-            <span>Phone: +971 55 10 82 212</span>
-            <span>Email: Info@frexialogistics.com</span>
-            <span>Web: www.frexialogisticllc.com</span>
-          </div>
         </div>
 
-        {/* Column 2: Our Services */}
+        {/* Column 2: Contact Info */}
         <div>
-          <h4 className="font-heading font-semibold text-sm text-frexia-dark tracking-wider uppercase mb-6">Our Services</h4>
-          <ul className="flex flex-col gap-3 text-sm text-gray-600 font-medium">
-            <li><Link href="#" className="hover:text-frexia-orange transition-colors">Air Freight</Link></li>
-            <li><Link href="#" className="hover:text-frexia-orange transition-colors">Sea Freight (FCL & LCL)</Link></li>
-            <li><Link href="#" className="hover:text-frexia-orange transition-colors">Land Transport</Link></li>
-            <li><Link href="#" className="hover:text-frexia-orange transition-colors">Customs Clearance</Link></li>
-            <li><Link href="#" className="hover:text-frexia-orange transition-colors">Cross Trade Logistics</Link></li>
+          <h4 className="font-heading font-bold text-sm text-frexia-blue tracking-wider uppercase mb-6">Contact Us</h4>
+          <ul className="flex flex-col gap-3 text-sm text-gray-700 font-medium">
+            <li className="flex flex-col gap-0.5">
+              <span className="text-[10px] text-gray-400 uppercase tracking-wider font-bold">Phone</span>
+              <a href="tel:+971551082212" className="hover:text-frexia-blue transition-colors text-frexia-dark font-semibold">+971 55 10 82 212</a>
+            </li>
+            <li className="flex flex-col gap-0.5">
+              <span className="text-[10px] text-gray-400 uppercase tracking-wider font-bold">Email</span>
+              <a href="mailto:Info@frexialogistics.com" className="hover:text-frexia-blue transition-colors text-frexia-dark font-semibold">Info@frexialogistics.com</a>
+            </li>
+            <li className="flex flex-col gap-0.5">
+              <span className="text-[10px] text-gray-400 uppercase tracking-wider font-bold">Web</span>
+              <a href="https://www.frexialogisticllc.com" target="_blank" rel="noopener noreferrer" className="hover:text-frexia-blue transition-colors text-frexia-dark font-semibold">www.frexialogisticllc.com</a>
+            </li>
           </ul>
         </div>
 
-        {/* Column 3: Industries */}
+        {/* Column 3: Our Services */}
         <div>
-          <h4 className="font-heading font-semibold text-sm text-frexia-dark tracking-wider uppercase mb-6">Industries Served</h4>
-          <ul className="flex flex-col gap-3 text-sm text-gray-600 font-medium">
-            <li><Link href="#" className="hover:text-frexia-orange transition-colors">Aerospace & AOG</Link></li>
-            <li><Link href="#" className="hover:text-frexia-orange transition-colors">Healthcare & Pharma</Link></li>
-            <li><Link href="#" className="hover:text-frexia-orange transition-colors">Oil & Gas Logistics</Link></li>
-            <li><Link href="#" className="hover:text-frexia-orange transition-colors">Technology & Retail</Link></li>
+          <h4 className="font-heading font-bold text-sm text-frexia-blue tracking-wider uppercase mb-6">Our Services</h4>
+          <ul className="flex flex-col gap-3 text-sm text-gray-700 font-medium">
+            <li><Link href="#" className="hover:text-frexia-blue transition-colors">Air Freight</Link></li>
+            <li><Link href="#" className="hover:text-frexia-blue transition-colors">Sea Freight (FCL &amp; LCL)</Link></li>
+            <li><Link href="#" className="hover:text-frexia-blue transition-colors">Land Transport</Link></li>
+            <li><Link href="#" className="hover:text-frexia-blue transition-colors">Customs Clearance</Link></li>
+            <li><Link href="#" className="hover:text-frexia-blue transition-colors">Cross Trade Logistics</Link></li>
           </ul>
         </div>
 
-        {/* Column 4: Quick Links */}
+        {/* Column 4: Industries */}
         <div>
-          <h4 className="font-heading font-semibold text-sm text-frexia-dark tracking-wider uppercase mb-6">Quick Links</h4>
-          <ul className="flex flex-col gap-3 text-sm text-gray-600 font-medium">
-            <li><Link href="#" className="hover:text-frexia-orange transition-colors">About Us</Link></li>
-            <li><Link href="#" className="hover:text-frexia-orange transition-colors">Careers</Link></li>
-            <li><Link href="#" className="hover:text-frexia-orange transition-colors">Contact Support</Link></li>
-            <li><Link href="#" className="hover:text-frexia-orange transition-colors">Track Cargo</Link></li>
+          <h4 className="font-heading font-bold text-sm text-frexia-blue tracking-wider uppercase mb-6">Industries Served</h4>
+          <ul className="flex flex-col gap-3 text-sm text-gray-700 font-medium">
+            <li><Link href="#" className="hover:text-frexia-blue transition-colors">Aerospace &amp; AOG</Link></li>
+            <li><Link href="#" className="hover:text-frexia-blue transition-colors">Healthcare &amp; Pharma</Link></li>
+            <li><Link href="#" className="hover:text-frexia-blue transition-colors">Oil &amp; Gas Logistics</Link></li>
+            <li><Link href="#" className="hover:text-frexia-blue transition-colors">Technology &amp; Retail</Link></li>
+          </ul>
+        </div>
+
+        {/* Column 5: Quick Links */}
+        <div>
+          <h4 className="font-heading font-bold text-sm text-frexia-blue tracking-wider uppercase mb-6">Quick Links</h4>
+          <ul className="flex flex-col gap-3 text-sm text-gray-700 font-medium">
+            <li><Link href="#" className="hover:text-frexia-blue transition-colors">About Us</Link></li>
+            <li><Link href="#" className="hover:text-frexia-blue transition-colors">Careers</Link></li>
+            <li><Link href="#" className="hover:text-frexia-blue transition-colors">Contact Support</Link></li>
+            <li><Link href="#" className="hover:text-frexia-blue transition-colors">Track Cargo</Link></li>
           </ul>
         </div>
       </div>
 
       {/* Bottom Bar */}
-      <div className="max-w-7xl mx-auto border-t border-gray-300 pt-8 flex flex-col md:flex-row justify-between items-center text-xs font-semibold text-gray-500">
+      <div className="max-w-7xl mx-auto border-t border-frexia-blue/15 pt-8 flex flex-col md:flex-row justify-between items-center text-xs font-semibold text-gray-600 relative z-10">
         <div>&copy; {new Date().getFullYear()} FREXIA LOGISTIC LLC. All rights reserved.</div>
         <div className="flex gap-6 mt-4 md:mt-0">
-          <Link href="#" className="hover:text-frexia-orange transition-colors">PRIVACY POLICY</Link>
+          <Link href="#" className="hover:text-frexia-blue transition-colors">PRIVACY POLICY</Link>
           <span>|</span>
-          <Link href="#" className="hover:text-frexia-orange transition-colors">TERMS OF SERVICE</Link>
+          <Link href="#" className="hover:text-frexia-blue transition-colors">TERMS OF SERVICE</Link>
           <span>|</span>
-          <Link href="#" className="hover:text-frexia-orange transition-colors">SECURITY</Link>
+          <Link href="#" className="hover:text-frexia-blue transition-colors">SECURITY</Link>
         </div>
       </div>
     </footer>

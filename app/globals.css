@@ -2,10 +2,16 @@
 
 @theme inline {
   /* Frexia Brand Colors */
-  --color-frexia-dark: #0A1128;
+  --color-frexia-dark: #0A1F6B;
   /* Deep Navy/Charcoal */
+  --color-frexia-blue: #0046BE;
+  /* Primary Blue (reference design) */
+  --color-frexia-blue-light: #E8F0FF;
+  /* Light Blue tint for backgrounds */
   --color-frexia-orange: #D96C2C;
   /* Copper/Orange Accent */
+  --color-frexia-orange-light: #FFF4EE;
+  /* Light Orange tint for backgrounds */
   --color-frexia-light: #F8FAFC;
   --color-frexia-gray: #334155;
 

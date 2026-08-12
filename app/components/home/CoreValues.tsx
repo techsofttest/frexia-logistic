@@ -1,66 +1,95 @@
-"use client";
-
 import Image from "next/image";
-import { motion } from "framer-motion";
-import Button from "../ui/Button";
+
+const coreValues = [
+  {
+    icon: (
+      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+      </svg>
+    ),
+    title: "Integrity",
+    desc: "We operate with the highest standards of honesty and transparency in every interaction with our clients and partners.",
+  },
+  {
+    icon: (
+      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+        <circle cx="12" cy="12" r="10" /><polyline points="12,6 12,12 16,14" />
+      </svg>
+    ),
+    title: "Reliability",
+    desc: "Our clients trust us because we consistently deliver on our commitments — on time, every time, without compromise.",
+  },
+  {
+    icon: (
+      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+      </svg>
+    ),
+    title: "Customer Focus",
+    desc: "Everything we do starts and ends with our clients. Their success is our success, and we tailor every solution to their unique needs.",
+  },
+  {
+    icon: (
+      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+      </svg>
+    ),
+    title: "Innovation",
+    desc: "We embrace technology and creative thinking to provide smarter, more efficient logistics solutions for a changing world.",
+  },
+  {
+    icon: (
+      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+        <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" /><line x1="12" y1="9" x2="12" y2="13" /><line x1="12" y1="17" x2="12.01" y2="17" />
+      </svg>
+    ),
+    title: "Safety First",
+    desc: "Every shipment is handled with rigorous attention to safety protocols, protecting your cargo and our people at every step.",
+  },
+  {
+    icon: (
+      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" /><polyline points="17 6 23 6 23 12" />
+      </svg>
+    ),
+    title: "Excellence",
+    desc: "We pursue excellence in every process, continuously improving our operations to deliver the best possible outcomes.",
+  },
+];
 
 export default function CoreValues() {
   return (
-    <section className="relative w-full py-40 px-16 md:pt-20 md:pb-50 text-white">
-      <div className="absolute inset-0 z-0 overflow-hidden">
-        <motion.div
-          initial={{ scale: 1 }}
-          animate={{ scale: 1.12 }}
-          transition={{ duration: 15, ease: "easeInOut", repeat: Infinity, repeatType: "reverse" }}
-          className="w-full h-full relative"
-        >
-          <Image
-            src="/box-truck/truck-withbg3.png"
-            alt="Safety and Integrity"
-            fill
-            sizes="100vw"
-            className="object-cover"
-          />
-        </motion.div>
-        <div className="absolute inset-0 bg-gradient-to-r from-transparent to-frexia-dark/80"></div>
-      </div>
-
-      {/* Decorative background arrows PNG */}
-      <div className="absolute right-0 top-0 bottom-0 w-full md:w-1/3 opacity-[0.03] pointer-events-none z-0">
-        <Image
-          src="/bg-shape/arrows.png"
-          alt="Decoration"
-          fill
-          sizes="(max-width: 768px) 100vw, 33vw"
-          className="object-contain object-right"
-          style={{ filter: "brightness(0) invert(1)" }}
-        />
-      </div>
-
-      <div className="relative z-10 max-w-7xl mx-auto flex flex-col md:flex-row items-start gap-16">
-        <div className="w-full md:w-1/2">
-          <h2 className="font-heading font-bold text-5xl mb-4 leading-tight uppercase">
-            Our Core Values
+    <section className="bg-gray-50 text-frexia-dark w-full py-20 px-8 md:px-16">
+      <div className="max-w-7xl mx-auto">
+        {/* Section header */}
+        <div className="text-center max-w-3xl mx-auto mb-16">
+          <span className="text-frexia-blue text-xs font-bold tracking-widest uppercase mb-3 block">What Drives Us</span>
+          <h2 className="font-heading font-bold text-4xl md:text-5xl mb-4">
+            Our Core <span className="text-frexia-blue">Values</span>
           </h2>
-          <h3 className="font-heading text-xl font-semibold text-gray-100 pt-4">
-            Dedicated to excellence in every delivery.
-          </h3>
+          <p className="text-gray-700 text-lg leading-relaxed">
+            Every shipment is handled with professionalism, precision, and care. These values define who we are and how we operate across every trade route and every client relationship.
+          </p>
         </div>
-        <div className="w-full md:w-1/2 pb-4">
-          <p className="text-gray-100 mb-8 leading-relaxed font-semibold text-lg">
-            Integrity • Reliability • Customer Focus • Innovation • Safety • Excellence
-          </p>
-          <p className="text-gray-100 mb-8 leading-relaxed">
-            Every shipment is handled with professionalism, precision, and care. We strive to exceed customer expectations by delivering logistics solutions that are dependable, efficient, and tailored to each client's business needs.
-          </p>
-          <div className="flex flex-col gap-4 items-start">
-            <div className="flex items-center gap-2 font-semibold hover:text-frexia-orange transition-colors cursor-pointer">
-              Join our Team
-              <Button variant="circle-icon-white-static">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
-              </Button>
+
+        {/* Values grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+          {coreValues.map((value) => (
+            <div
+              key={value.title}
+              className="bg-white rounded-xl p-8 border border-gray-100 hover:border-frexia-blue/20 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group cursor-pointer flex flex-col gap-5"
+            >
+              <div className="w-16 h-16 rounded-xl bg-frexia-blue-light text-frexia-blue flex items-center justify-center transition-colors duration-300 group-hover:bg-frexia-blue group-hover:text-white">
+                {value.icon}
+              </div>
+              <div>
+                <h3 className="font-heading font-bold text-xl mb-2 group-hover:text-frexia-blue transition-colors">
+                  {value.title}
+                </h3>
+                <p className="text-gray-700 text-sm leading-relaxed">{value.desc}</p>
+              </div>
             </div>
-          </div>
+          ))}
         </div>
       </div>
     </section>

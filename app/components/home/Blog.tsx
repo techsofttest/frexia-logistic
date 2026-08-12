@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Button from "../ui/Button";
+import Link from "next/link";
 
 export default function Blog() {
   const articles = [
@@ -10,7 +10,7 @@ export default function Blog() {
       date: "July 28, 2026",
       image: "/news/compliance.jpg",
       category: "COMPLIANCE",
-      readTime: "4 MIN READ"
+      readTime: "4 MIN READ",
     },
     {
       id: 2,
@@ -19,7 +19,7 @@ export default function Blog() {
       date: "July 22, 2026",
       image: "/news/logistics.jpg",
       category: "LOGISTICS",
-      readTime: "5 MIN READ"
+      readTime: "5 MIN READ",
     },
     {
       id: 3,
@@ -28,31 +28,36 @@ export default function Blog() {
       date: "July 15, 2026",
       image: "/news/technology.jpg",
       category: "TECHNOLOGY",
-      readTime: "3 MIN READ"
-    }
+      readTime: "3 MIN READ",
+    },
   ];
 
   return (
-    <section className="relative z-30 bg-gray-100 text-frexia-dark w-[95%] self-start px-16 md:px-32 pt-24 pb-24 rounded-tr-[4rem]">
+    <section className="bg-gray-50 text-frexia-dark w-full py-20 px-8 md:px-16">
       <div className="max-w-7xl mx-auto">
-        <h4 className="text-xs font-semibold tracking-widest text-gray-500 mb-2 uppercase">Updates</h4>
-        <div className="flex justify-between items-end mb-12">
-          <h2 className="font-heading font-bold text-5xl text-frexia-dark uppercase">
-            What's New at <span className="italic text-frexia-orange">Frexia</span>
+        <span className="text-frexia-blue text-xs font-bold tracking-widest uppercase mb-3 block">Updates</span>
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+          <h2 className="font-heading font-bold text-4xl md:text-5xl">
+            What&apos;s New at <span className="text-frexia-blue">Frexia</span>
           </h2>
-          <div className="flex items-center gap-2 font-semibold hover:text-frexia-orange transition-colors cursor-pointer">
+          <Link
+            href="#"
+            className="shrink-0 inline-flex items-center gap-2 text-frexia-blue font-bold text-sm hover:gap-4 transition-all duration-300 border-b border-frexia-blue/30 pb-1"
+          >
             All Articles
-            <Button variant="circle-icon-dark-static">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
-            </Button>
-          </div>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </Link>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-7">
           {articles.map((article) => (
-            <div key={article.id} className="flex flex-col bg-white rounded-3xl overflow-hidden transition-all duration-300 group cursor-pointer shadow-sm hover:shadow-lg border border-gray-150">
-              {/* Image on Top (flush with edges) */}
-              <div className="relative h-56 w-full">
+            <div
+              key={article.id}
+              className="group flex flex-col bg-white rounded-xl overflow-hidden border border-gray-100 hover:border-frexia-blue/20 hover:shadow-xl transition-all duration-300 cursor-pointer"
+            >
+              <div className="relative h-52 w-full overflow-hidden">
                 <Image
                   src={article.image}
                   alt={article.title}
@@ -60,15 +65,28 @@ export default function Blog() {
                   sizes="(max-width: 768px) 100vw, 33vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
-              </div>
-              {/* Content Below */}
-              <div className="p-6 flex flex-col gap-3">
-                <div className="flex items-center gap-2 text-xs font-bold">
-                  <span className="bg-frexia-dark text-white px-2 py-0.5 rounded text-[11px] font-extrabold">{article.category}</span>
-                  <span className="text-gray-550 font-medium">{article.date}</span>
+                <div className="absolute top-4 left-4">
+                  <span className="bg-frexia-blue text-white text-[11px] font-bold px-3 py-1 rounded-md">
+                    {article.category}
+                  </span>
                 </div>
-                <h3 className="font-heading font-bold text-lg line-clamp-2 transition-colors group-hover:text-frexia-orange text-frexia-dark leading-snug">{article.title}</h3>
-                <p className="text-sm text-gray-600 line-clamp-3 leading-relaxed">{article.summary}</p>
+              </div>
+              <div className="p-6 flex flex-col gap-3">
+                <div className="flex items-center gap-3 text-xs text-gray-600 font-medium">
+                  <span>{article.date}</span>
+                  <span>·</span>
+                  <span>{article.readTime}</span>
+                </div>
+                <h3 className="font-heading font-bold text-lg leading-snug group-hover:text-frexia-blue transition-colors line-clamp-2">
+                  {article.title}
+                </h3>
+                <p className="text-gray-700 text-sm leading-relaxed line-clamp-3">{article.summary}</p>
+                <div className="flex items-center gap-1.5 text-frexia-blue font-semibold text-sm pt-2 border-t border-gray-100 mt-auto">
+                  Read More
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </div>
               </div>
             </div>
           ))}

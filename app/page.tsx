@@ -5,9 +5,9 @@ import OurServices from "./components/home/OurServices";
 import IndustriesServe from "./components/home/IndustriesServe";
 import MissionTech from "./components/home/MissionTech";
 import CoreValues from "./components/home/CoreValues";
-import Expertise from "./components/home/Expertise";
+import FAQ from "./components/home/FAQ";
+import OurCommitment from "./components/home/OurCommitment";
 import Blog from "./components/home/Blog";
-import PreFooter from "./components/home/PreFooter";
 import GetInTouch from "./components/home/GetInTouch";
 
 export default function Home() {
@@ -18,11 +18,11 @@ export default function Home() {
       <GlobalReach />
       <OurServices />
       <IndustriesServe />
-      <MissionTech />
       <CoreValues />
-      <Expertise />
+      <MissionTech />
+      <FAQ />
+      <OurCommitment />
       <Blog />
-      <PreFooter />
       <GetInTouch />
     </main>
   );
