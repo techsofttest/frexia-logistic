@@ -44,7 +44,7 @@ export default function OurCommitment() {
             </div>
             <Link
               href="#"
-              className="inline-flex items-center gap-2 bg-frexia-orange text-white px-5 py-2 rounded-md font-semibold text-xs hover:bg-orange-700 transition-colors w-fit"
+              className="inline-flex items-center gap-2 bg-frexia-orange text-white px-5 py-2 rounded-md font-semibold text-xs hover:bg-frexia-orange-hover transition-colors w-fit"
             >
               Commodities
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
@@ -66,7 +66,7 @@ export default function OurCommitment() {
             </div>
             <Link
               href="#"
-              className="inline-flex items-center gap-2 bg-frexia-orange text-white px-5 py-2 rounded-md font-semibold text-xs hover:bg-orange-700 transition-colors w-fit"
+              className="inline-flex items-center gap-2 bg-frexia-orange text-white px-5 py-2 rounded-md font-semibold text-xs hover:bg-frexia-orange-hover transition-colors w-fit"
             >
               Services
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">

@@ -4,12 +4,16 @@
   /* Frexia Brand Colors */
   --color-frexia-dark: #2D3748;
   /* Dark Silver Gray for headings/text */
-  --color-frexia-blue: #C4551D;
-  /* Darker Brand Orange (#C4551D) */
+  --color-frexia-blue: #BF7A50;
+  /* Brand Orange (#BF7A50) */
+  --color-frexia-blue-hover: #A5643C;
+  /* Darker Hover shade for #BF7A50 */
   --color-frexia-blue-light: #FFF4EE;
-  /* Replaced Light Blue tint with Light Orange tint */
-  --color-frexia-orange: #C4551D;
-  /* Darker Copper/Orange Accent */
+  /* Light Orange tint for backgrounds */
+  --color-frexia-orange: #BF7A50;
+  /* Brand Orange (#BF7A50) */
+  --color-frexia-orange-hover: #A5643C;
+  /* Darker Hover shade for #BF7A50 */
   --color-frexia-orange-light: #FFF4EE;
   /* Light Orange tint for backgrounds */
   --color-frexia-light: #F8FAFC;
@@ -64,9 +68,9 @@ h6 {
 
 /* Glow ring keyframes */
 @keyframes pulse-ring {
-  0% { box-shadow: 0 0 0 0 rgba(196, 85, 29, 0.4); }
-  70% { box-shadow: 0 0 0 10px rgba(196, 85, 29, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(196, 85, 29, 0); }
+  0% { box-shadow: 0 0 0 0 rgba(191, 122, 80, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(191, 122, 80, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(191, 122, 80, 0); }
 }
 
 /* Button horizontal wobble shake keyframes */

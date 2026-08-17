@@ -51,7 +51,7 @@ export default function FAQ() {
           </p>
           <a
             href="mailto:info@frexia.live"
-            className="inline-flex items-center gap-2 bg-frexia-blue text-white px-7 py-3.5 rounded-md font-semibold text-sm hover:bg-orange-700 transition-colors duration-300"
+            className="inline-flex items-center gap-2 bg-frexia-blue text-white px-7 py-3.5 rounded-md font-semibold text-sm hover:bg-frexia-blue-hover transition-colors duration-300"
           >
             Ask a Question
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">

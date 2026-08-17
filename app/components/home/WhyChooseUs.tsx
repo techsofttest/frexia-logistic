@@ -211,7 +211,7 @@ export default function WhyChooseUs() {
       <div className="w-full">
         <div className="w-full grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 divide-x divide-white/15 border-t border-white/15 items-stretch bg-frexia-blue">
           {bottomFeatures.map((item) => (
-            <div key={item.title} className="flex items-center gap-4 bg-frexia-blue text-white p-8 rounded-none hover:bg-orange-700 transition-all duration-300 text-left">
+            <div key={item.title} className="flex items-center gap-4 bg-frexia-blue text-white p-8 rounded-none hover:bg-frexia-blue-hover transition-all duration-300 text-left">
               <div className="w-12 h-12 rounded-full bg-white/15 text-white flex items-center justify-center shrink-0 border border-white/10">
                 {item.icon}
               </div>

@@ -26,7 +26,7 @@ export default function OurServices() {
           </div>
           <Link
             href="#"
-            className="shrink-0 inline-flex items-center gap-2 bg-frexia-blue text-white px-7 py-3.5 rounded-md font-semibold text-sm hover:bg-orange-700 transition-colors duration-300"
+            className="shrink-0 inline-flex items-center gap-2 bg-frexia-blue text-white px-7 py-3.5 rounded-md font-semibold text-sm hover:bg-frexia-blue-hover transition-colors duration-300"
           >
             All Services
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
@@ -61,7 +61,7 @@ export default function OurServices() {
                   {service.name}
                 </h3>
                 <p className="text-gray-700 text-base leading-relaxed flex-1">{service.desc}</p>
-                <button className="flex items-center justify-center gap-2 w-full bg-frexia-blue text-white font-bold text-sm py-3 rounded-md hover:bg-orange-700 active:scale-95 transition-all duration-300 mt-2">
+                <button className="flex items-center justify-center gap-2 w-full bg-frexia-blue text-white font-bold text-sm py-3 rounded-md hover:bg-frexia-blue-hover active:scale-95 transition-all duration-300 mt-2">
                   Find Out More
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
                     <path d="M5 12h14M12 5l7 7-7 7" />
