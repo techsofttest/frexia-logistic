@@ -16,9 +16,9 @@ export default function OurServices() {
         {/* Section header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
           <div>
-            <span className="text-frexia-blue text-xs font-bold tracking-widest uppercase mb-3 block">What We Do</span>
-            <h2 className="font-heading font-bold text-4xl md:text-5xl">
-              Explore Our <span className="text-frexia-blue">Services</span>
+            <span className="text-slate-500 text-xs font-bold tracking-widest uppercase mb-3 block">What We Do</span>
+            <h2 className="font-heading font-bold text-4xl md:text-5xl text-slate-800">
+              Explore Our <span className="text-slate-700">Services</span>
             </h2>
             <p className="text-gray-700 text-lg leading-relaxed mt-4 max-w-2xl">
               We provide end-to-end logistics services that connect businesses globally. Our capabilities span Air Freight, Sea Freight, Land Transport, Customs Clearance, and Cross Trade solutions.
@@ -26,7 +26,7 @@ export default function OurServices() {
           </div>
           <Link
             href="#"
-            className="shrink-0 inline-flex items-center gap-2 bg-frexia-blue text-white px-7 py-3.5 rounded-md font-semibold text-sm hover:bg-blue-700 transition-colors duration-300"
+            className="shrink-0 inline-flex items-center gap-2 bg-frexia-blue text-white px-7 py-3.5 rounded-md font-semibold text-sm hover:bg-orange-700 transition-colors duration-300"
           >
             All Services
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
@@ -61,7 +61,7 @@ export default function OurServices() {
                   {service.name}
                 </h3>
                 <p className="text-gray-700 text-base leading-relaxed flex-1">{service.desc}</p>
-                <button className="flex items-center justify-center gap-2 w-full bg-frexia-blue text-white font-bold text-sm py-3 rounded-md hover:bg-blue-700 active:scale-95 transition-all duration-300 mt-2">
+                <button className="flex items-center justify-center gap-2 w-full bg-frexia-blue text-white font-bold text-sm py-3 rounded-md hover:bg-orange-700 active:scale-95 transition-all duration-300 mt-2">
                   Find Out More
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
                     <path d="M5 12h14M12 5l7 7-7 7" />

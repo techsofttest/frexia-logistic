@@ -159,7 +159,7 @@ export default function Hero() {
               animate="center"
               exit="exit"
               transition={{ duration: 0.5, ease: "easeOut", delay: 0.1 }}
-              className="text-blue-100 text-base md:text-lg leading-relaxed max-w-lg font-medium"
+              className="text-orange-100 text-base md:text-lg leading-relaxed max-w-lg font-medium"
             >
               {slide.desc}
             </motion.p>
@@ -178,7 +178,7 @@ export default function Hero() {
             >
               <Link
                 href="#services"
-                className="inline-flex items-center gap-2.5 bg-frexia-blue text-white px-8 py-3.5 rounded-md font-semibold text-sm tracking-wide hover:bg-blue-700 active:scale-95 transition-all duration-300"
+                className="inline-flex items-center gap-2.5 bg-frexia-blue text-white px-8 py-3.5 rounded-md font-semibold text-sm tracking-wide hover:bg-orange-700 active:scale-95 transition-all duration-300"
               >
                 {slide.cta}
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">

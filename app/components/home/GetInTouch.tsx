@@ -28,7 +28,7 @@ export default function GetInTouch() {
       {/* LEFT: Blue form panel */}
       <div className="w-full md:w-1/2 bg-frexia-blue text-white px-10 md:px-16 py-16 flex flex-col justify-center gap-8">
         <div>
-          <span className="text-blue-200 text-xs font-bold tracking-widest uppercase mb-3 block">Request a Quote</span>
+          <span className="text-orange-200 text-xs font-bold tracking-widest uppercase mb-3 block">Request a Quote</span>
           <h2 className="font-heading font-bold text-3xl md:text-4xl leading-tight mb-2">
             Get a Quote Today
           </h2>
@@ -53,7 +53,7 @@ export default function GetInTouch() {
               />
             </div>
             <div className="flex flex-col gap-1.5">
-              <label htmlFor="contact-email" className="text-blue-200 text-xs font-semibold uppercase tracking-wide">Email Address</label>
+              <label htmlFor="contact-email" className="text-orange-200 text-xs font-semibold uppercase tracking-wide">Email Address</label>
               <input
                 id="contact-email"
                 name="email"
@@ -69,7 +69,7 @@ export default function GetInTouch() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="flex flex-col gap-1.5">
-              <label htmlFor="contact-phone" className="text-blue-200 text-xs font-semibold uppercase tracking-wide">Phone Number</label>
+              <label htmlFor="contact-phone" className="text-orange-200 text-xs font-semibold uppercase tracking-wide">Phone Number</label>
               <input
                 id="contact-phone"
                 name="phone"
@@ -81,7 +81,7 @@ export default function GetInTouch() {
               />
             </div>
             <div className="flex flex-col gap-1.5">
-              <label htmlFor="contact-service" className="text-blue-200 text-xs font-semibold uppercase tracking-wide">Service Type</label>
+              <label htmlFor="contact-service" className="text-orange-200 text-xs font-semibold uppercase tracking-wide">Service Type</label>
               <select
                 id="contact-service"
                 name="service"
@@ -100,7 +100,7 @@ export default function GetInTouch() {
           </div>
 
           <div className="flex flex-col gap-1.5">
-            <label htmlFor="contact-message" className="text-blue-200 text-xs font-semibold uppercase tracking-wide">Message / Cargo Details</label>
+            <label htmlFor="contact-message" className="text-orange-200 text-xs font-semibold uppercase tracking-wide">Message / Cargo Details</label>
             <textarea
               id="contact-message"
               name="message"
@@ -115,7 +115,7 @@ export default function GetInTouch() {
           <button
             type="submit"
             id="contact-submit-btn"
-            className="w-full bg-white text-frexia-blue font-bold py-3.5 rounded-md hover:bg-blue-50 transition-colors duration-300 text-sm tracking-wide mt-1"
+            className="w-full bg-white text-frexia-blue font-bold py-3.5 rounded-md hover:bg-orange-50 transition-colors duration-300 text-sm tracking-wide mt-1"
           >
             Send Request
           </button>
@@ -145,7 +145,7 @@ export default function GetInTouch() {
           </div>
 
           <h3 className="font-heading font-bold text-3xl md:text-4xl text-white leading-tight">
-            Partner with us for <span className="italic text-frexia-orange">Boundless</span> Logistics Solutions
+            Partner with us for <span className="italic text-slate-300">Boundless</span> Logistics Solutions
           </h3>
 
           <p className="text-white text-base leading-relaxed max-w-md">

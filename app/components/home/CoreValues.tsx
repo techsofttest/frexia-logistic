@@ -63,9 +63,9 @@ export default function CoreValues() {
       <div className="max-w-7xl mx-auto">
         {/* Section header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-frexia-blue text-xs font-bold tracking-widest uppercase mb-3 block">What Drives Us</span>
-          <h2 className="font-heading font-bold text-4xl md:text-5xl mb-4">
-            Our Core <span className="text-frexia-blue">Values</span>
+          <span className="text-slate-500 text-xs font-bold tracking-widest uppercase mb-3 block">What Drives Us</span>
+          <h2 className="font-heading font-bold text-4xl md:text-5xl mb-4 text-slate-800">
+            Our Core <span className="text-slate-700">Values</span>
           </h2>
           <p className="text-gray-700 text-lg leading-relaxed">
             Every shipment is handled with professionalism, precision, and care. These values define who we are and how we operate across every trade route and every client relationship.

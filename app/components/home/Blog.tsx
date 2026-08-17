@@ -35,10 +35,10 @@ export default function Blog() {
   return (
     <section className="bg-gray-50 text-frexia-dark w-full py-20 px-16 md:px-24">
       <div className="max-w-7xl mx-auto">
-        <span className="text-frexia-blue text-xs font-bold tracking-widest uppercase mb-3 block">Updates</span>
+        <span className="text-slate-500 text-xs font-bold tracking-widest uppercase mb-3 block">Updates</span>
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
-          <h2 className="font-heading font-bold text-4xl md:text-5xl">
-            What&apos;s New at <span className="text-frexia-blue">Frexia</span>
+          <h2 className="font-heading font-bold text-4xl md:text-5xl text-slate-800">
+            What&apos;s New at <span className="text-slate-700">Frexia</span>
           </h2>
           <Link
             href="#"
@@ -78,7 +78,7 @@ export default function Blog() {
                   <span>·</span>
                   <span>{article.readTime}</span>
                 </div>
-                <h3 className="font-heading font-bold text-2xl leading-snug group-hover:text-frexia-blue transition-colors line-clamp-2">
+                <h3 className="font-heading font-bold text-2xl text-slate-800 leading-snug group-hover:text-slate-900 transition-colors line-clamp-2">
                   {article.title}
                 </h3>
                 <p className="text-gray-700 text-base leading-relaxed line-clamp-3">{article.summary}</p>

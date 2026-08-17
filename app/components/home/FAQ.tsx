@@ -42,16 +42,16 @@ export default function FAQ() {
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row gap-16 items-start">
         {/* Left: header */}
         <div className="w-full md:w-5/12 md:sticky md:top-32">
-          <span className="text-frexia-blue text-xs font-bold tracking-widest uppercase mb-3 block">Got Questions?</span>
-          <h2 className="font-heading font-bold text-4xl md:text-5xl leading-tight mb-6">
-            Frequently Asked <span className="text-frexia-blue">Questions</span>
+          <span className="text-slate-500 text-xs font-bold tracking-widest uppercase mb-3 block">Got Questions?</span>
+          <h2 className="font-heading font-bold text-4xl md:text-5xl leading-tight mb-6 text-slate-800">
+            Frequently Asked <span className="text-slate-700">Questions</span>
           </h2>
           <p className="text-gray-700 text-lg leading-relaxed mb-8">
             Find answers to the most common questions about our freight and logistics services. Can't find what you're looking for? Reach out directly.
           </p>
           <a
             href="mailto:info@frexia.live"
-            className="inline-flex items-center gap-2 bg-frexia-blue text-white px-7 py-3.5 rounded-md font-semibold text-sm hover:bg-blue-700 transition-colors duration-300"
+            className="inline-flex items-center gap-2 bg-frexia-blue text-white px-7 py-3.5 rounded-md font-semibold text-sm hover:bg-orange-700 transition-colors duration-300"
           >
             Ask a Question
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
@@ -89,7 +89,7 @@ export default function FAQ() {
                       </svg>
                     )}
                   </div>
-                  <span className={`font-heading font-semibold text-base leading-snug ${openIndex === idx ? "text-frexia-blue" : "text-frexia-dark"}`}>
+                  <span className={`font-heading font-semibold text-base leading-snug ${openIndex === idx ? "text-slate-900" : "text-slate-700"}`}>
                     {faq.question}
                   </span>
                 </div>

@@ -39,7 +39,7 @@ export default function GlobalReach() {
             />
             <div className="absolute inset-0 bg-gradient-to-b from-frexia-blue/90 via-frexia-blue/40 to-transparent" />
             <div className="absolute top-0 left-0 p-10 text-white">
-              <span className="text-blue-200 text-xs font-bold tracking-widest uppercase mb-3 block">Our Network</span>
+              <span className="text-orange-200 text-xs font-bold tracking-widest uppercase mb-3 block">Our Network</span>
               <h2 className="font-heading font-bold text-4xl md:text-5xl uppercase tracking-tight leading-none mb-4">
                 Global <span className="italic font-light">Reach</span>
               </h2>
@@ -54,7 +54,7 @@ export default function GlobalReach() {
             {perks.map((perk) => (
               <div
                 key={perk.name}
-                className="bg-frexia-blue-light border border-blue-100 rounded-2xl p-7 flex items-center gap-6 hover:shadow-lg hover:border-frexia-blue/30 transition-all duration-300 group cursor-pointer"
+                className="bg-frexia-blue-light border border-orange-100 rounded-2xl p-7 flex items-center gap-6 hover:shadow-lg hover:border-frexia-blue/30 transition-all duration-300 group cursor-pointer"
               >
                 <div className="relative w-16 h-16 shrink-0 transition-transform duration-300 group-hover:scale-110">
                   <Image
@@ -66,7 +66,7 @@ export default function GlobalReach() {
                   />
                 </div>
                 <div>
-                  <h3 className="font-heading font-bold text-xl text-frexia-dark mb-1.5 group-hover:text-frexia-blue transition-colors">
+                  <h3 className="font-heading font-bold text-xl text-slate-800 mb-1.5 group-hover:text-slate-900 transition-colors">
                     {perk.name}
                   </h3>
                   <p className="text-gray-800 text-base leading-relaxed">{perk.desc}</p>

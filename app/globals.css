@@ -2,18 +2,18 @@
 
 @theme inline {
   /* Frexia Brand Colors */
-  --color-frexia-dark: #0A1F6B;
-  /* Deep Navy/Charcoal */
-  --color-frexia-blue: #0046BE;
-  /* Primary Blue (reference design) */
-  --color-frexia-blue-light: #E8F0FF;
-  /* Light Blue tint for backgrounds */
-  --color-frexia-orange: #D96C2C;
-  /* Copper/Orange Accent */
+  --color-frexia-dark: #2D3748;
+  /* Dark Silver Gray for headings/text */
+  --color-frexia-blue: #C4551D;
+  /* Darker Brand Orange (#C4551D) */
+  --color-frexia-blue-light: #FFF4EE;
+  /* Replaced Light Blue tint with Light Orange tint */
+  --color-frexia-orange: #C4551D;
+  /* Darker Copper/Orange Accent */
   --color-frexia-orange-light: #FFF4EE;
   /* Light Orange tint for backgrounds */
   --color-frexia-light: #F8FAFC;
-  --color-frexia-gray: #334155;
+  --color-frexia-gray: #4A5568;
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -64,9 +64,9 @@ h6 {
 
 /* Glow ring keyframes */
 @keyframes pulse-ring {
-  0% { box-shadow: 0 0 0 0 rgba(0, 70, 190, 0.4); }
-  70% { box-shadow: 0 0 0 10px rgba(0, 70, 190, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(0, 70, 190, 0); }
+  0% { box-shadow: 0 0 0 0 rgba(196, 85, 29, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(196, 85, 29, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(196, 85, 29, 0); }
 }
 
 /* Button horizontal wobble shake keyframes */

@@ -130,7 +130,7 @@ export default function WhyChooseUs() {
           ].map((stat) => (
             <div key={stat.label} className="flex flex-col items-center text-center gap-1 py-2">
               <span className="font-heading font-bold text-4xl text-white">{stat.value}</span>
-              <span className="text-blue-200 text-sm font-medium">{stat.label}</span>
+              <span className="text-orange-200 text-sm font-medium">{stat.label}</span>
             </div>
           ))}
         </div>
@@ -153,16 +153,16 @@ export default function WhyChooseUs() {
           {/* Floating badge */}
           <div className="absolute -bottom-6 -right-6 bg-frexia-blue text-white rounded-2xl p-6 shadow-2xl">
             <div className="font-heading font-bold text-4xl">10+</div>
-            <div className="text-blue-200 text-sm font-medium mt-1">Years of Excellence</div>
+            <div className="text-orange-200 text-sm font-medium mt-1">Years of Excellence</div>
           </div>
         </div>
 
         {/* Right: content */}
         <div className="w-full md:w-1/2 flex flex-col gap-8">
           <div>
-            <span className="text-frexia-blue text-xs font-bold tracking-widest uppercase mb-3 block">Why Choose Us</span>
-            <h2 className="font-heading font-bold text-4xl md:text-5xl leading-tight mb-4">
-              People Driven By <span className="text-frexia-blue">Expertise.</span>
+            <span className="text-slate-500 text-xs font-bold tracking-widest uppercase mb-3 block">Why Choose Us</span>
+            <h2 className="font-heading font-bold text-4xl md:text-5xl leading-tight mb-4 text-slate-800">
+              People Driven By <span className="text-slate-700">Expertise.</span>
             </h2>
             <p className="text-gray-800 text-lg leading-relaxed">
               Frexia Logistic LLC is a dynamic, customer-focused company dedicated to delivering reliable, efficient, and cost-effective transportation solutions worldwide. We combine deep industry knowledge with cutting-edge technology to keep your supply chain moving.
@@ -197,7 +197,7 @@ export default function WhyChooseUs() {
                 {feature.icon}
               </div>
               <div>
-                <h3 className="font-heading font-bold text-lg text-white mb-2.5 group-hover:text-blue-200 transition-colors">
+                <h3 className="font-heading font-bold text-lg text-white mb-2.5 group-hover:text-orange-200 transition-colors">
                   {feature.title}
                 </h3>
                 <p className="text-white text-sm leading-relaxed max-w-xs">{feature.desc}</p>
@@ -211,7 +211,7 @@ export default function WhyChooseUs() {
       <div className="w-full">
         <div className="w-full grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 divide-x divide-white/15 border-t border-white/15 items-stretch bg-frexia-blue">
           {bottomFeatures.map((item) => (
-            <div key={item.title} className="flex items-center gap-4 bg-frexia-blue text-white p-8 rounded-none hover:bg-blue-700 transition-all duration-300 text-left">
+            <div key={item.title} className="flex items-center gap-4 bg-frexia-blue text-white p-8 rounded-none hover:bg-orange-700 transition-all duration-300 text-left">
               <div className="w-12 h-12 rounded-full bg-white/15 text-white flex items-center justify-center shrink-0 border border-white/10">
                 {item.icon}
               </div>

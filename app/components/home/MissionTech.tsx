@@ -42,7 +42,7 @@ export default function MissionTech() {
             {point.icon}
           </div>
           <div>
-            <h3 className="font-heading font-bold text-2xl text-white mb-2.5 group-hover:text-blue-200 transition-colors">
+            <h3 className="font-heading font-bold text-2xl text-white mb-2.5 group-hover:text-orange-200 transition-colors">
               {point.title}
             </h3>
             <p className="text-white text-sm leading-relaxed max-w-xs mx-auto">{point.text}</p>

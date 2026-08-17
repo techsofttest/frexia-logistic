@@ -20,9 +20,9 @@ export default function Home() {
       <IndustriesServe />
       <CoreValues />
       <MissionTech />
-      <FAQ />
+      {/* <FAQ /> */}
       <OurCommitment />
-      <Blog />
+      {/* <Blog /> */}
       <GetInTouch />
     </main>
   );

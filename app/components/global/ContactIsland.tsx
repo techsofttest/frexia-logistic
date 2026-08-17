@@ -11,7 +11,7 @@ export default function ContactIsland() {
       initial={{ y: 100, x: "-50%", opacity: 0 }}
       animate={{ y: 0, x: "-50%", opacity: 1 }}
       transition={{ delay: 1, duration: 0.6, ease: "easeOut" }}
-      className="fixed bottom-6 left-1/2 z-50 flex items-center gap-2 p-1.5 bg-frexia-blue/95 backdrop-blur-md border border-white/20 rounded-full shadow-2xl overflow-visible"
+      className="fixed bottom-6 left-1/2 z-50 flex items-center gap-2 p-1.5 bg-white/95 backdrop-blur-md border border-gray-200/80 rounded-full shadow-2xl overflow-visible"
     >
       {/* WhatsApp Button */}
       <a
@@ -27,26 +27,26 @@ export default function ContactIsland() {
       </a>
 
       {/* Divider */}
-      <div className="w-px h-5 bg-white/25" />
+      <div className="w-px h-5 bg-gray-200" />
 
-      {/* Support / Headset Toggle Button (hover triggers tossing socials menu) */}
+      {/* Support / Headset Toggle Button */}
       <div
         className="relative"
         onMouseEnter={() => setShowSocials(true)}
         onMouseLeave={() => setShowSocials(false)}
       >
         <button
-          className="flex items-center justify-center w-9 h-9 bg-white text-frexia-blue rounded-full transition-all duration-300 shadow-md cursor-pointer animate-pulse-ring"
+          className="flex items-center justify-center w-9 h-9 bg-orange-50 text-frexia-blue rounded-full transition-all duration-300 shadow-sm cursor-pointer animate-pulse-ring"
           aria-label="Social Links"
         >
-          {/* Headset agent icon matching uploaded design */}
+          {/* Headset agent icon */}
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
             <path d="M3 18v-6a9 9 0 0 1 18 0v6" />
             <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" />
           </svg>
         </button>
 
-        {/* Tossing social media icons above on hover. Offset padding added below to ensure clickable gap is covered */}
+        {/* Tossing social media icons above on hover */}
         <div
           className={`absolute bottom-full left-1/2 -translate-x-1/2 pb-4 flex flex-col gap-2 transition-all duration-300 origin-bottom ${showSocials ? "opacity-100 scale-100 translate-y-0" : "opacity-0 scale-75 translate-y-4 pointer-events-none"
             }`}
@@ -56,7 +56,7 @@ export default function ContactIsland() {
             href="https://twitter.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="w-12 h-12 rounded-full bg-frexia-blue border border-white/20 text-white flex items-center justify-center hover:bg-blue-600 transition-all duration-300 shadow-md hover:-translate-y-1"
+            className="w-12 h-12 rounded-full bg-frexia-blue border border-white/20 text-white flex items-center justify-center hover:bg-orange-600 transition-all duration-300 shadow-md hover:-translate-y-1"
           >
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
               <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
@@ -67,22 +67,22 @@ export default function ContactIsland() {
             href="https://linkedin.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="w-12 h-12 rounded-full bg-frexia-blue border border-white/20 text-white flex items-center justify-center hover:bg-blue-600 transition-all duration-300 shadow-md hover:-translate-y-1"
+            className="w-12 h-12 rounded-full bg-frexia-blue border border-white/20 text-white flex items-center justify-center hover:bg-orange-600 transition-all duration-300 shadow-md hover:-translate-y-1"
           >
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+              <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75-1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
             </svg>
           </a>
         </div>
       </div>
 
       {/* Divider */}
-      <div className="w-px h-5 bg-white/25" />
+      <div className="w-px h-5 bg-gray-200" />
 
       {/* Contact Button */}
       <a
         href="tel:+97142244022"
-        className="flex items-center gap-2 px-4 py-2 bg-white text-frexia-blue hover:bg-blue-50 font-semibold text-sm rounded-full transition-all duration-300 shadow-md hover:scale-105 active:scale-95 cursor-pointer animate-pulse-ring-white animate-shake-button"
+        className="flex items-center gap-2 px-4 py-2 bg-frexia-blue text-white hover:bg-orange-800 font-semibold text-sm rounded-full transition-all duration-300 shadow-md hover:scale-105 active:scale-95 cursor-pointer animate-pulse-ring-white animate-shake-button"
       >
         <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
           <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.302a12.017 12.017 0 01-5.283-5.284c-.24-.441-.074-.927.302-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
