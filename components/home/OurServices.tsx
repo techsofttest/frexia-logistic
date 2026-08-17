@@ -37,39 +37,45 @@ export default function OurServices() {
 
         {/* 3-column grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          {services.map((service) => (
-            <div
-              key={service.name}
-              className="group flex flex-col bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-xl hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer"
-            >
-              {/* Image */}
-              <div className="relative h-56 w-full overflow-hidden">
-                <Image
-                  src={service.image}
-                  alt={service.name}
-                  fill
-                  quality={95}
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-frexia-blue/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-              </div>
+          {services.map((service) => {
+            const slug = service.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+            return (
+              <div
+                key={service.name}
+                className="group flex flex-col bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-xl hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer"
+              >
+                {/* Image */}
+                <Link href={`/services/${slug}`} className="relative h-56 w-full overflow-hidden block">
+                  <Image
+                    src={service.image}
+                    alt={service.name}
+                    fill
+                    quality={95}
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-frexia-blue/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                </Link>
 
-              {/* Content */}
-              <div className="p-7 flex flex-col gap-4 flex-1">
-                <h3 className="font-heading font-bold text-2xl text-frexia-dark group-hover:text-frexia-blue transition-colors">
-                  {service.name}
-                </h3>
-                <p className="text-gray-700 text-base leading-relaxed flex-1">{service.desc}</p>
-                <button className="flex items-center justify-center gap-2 w-full bg-frexia-blue text-white font-bold text-sm py-3 rounded-md hover:bg-frexia-blue-hover active:scale-95 transition-all duration-300 mt-2">
-                  Find Out More
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-                    <path d="M5 12h14M12 5l7 7-7 7" />
-                  </svg>
-                </button>
+                {/* Content */}
+                <div className="p-7 flex flex-col gap-4 flex-1">
+                  <h3 className="font-heading font-bold text-2xl text-frexia-dark group-hover:text-frexia-blue transition-colors">
+                    <Link href={`/services/${slug}`}>{service.name}</Link>
+                  </h3>
+                  <p className="text-gray-700 text-base leading-relaxed flex-1">{service.desc}</p>
+                  <Link
+                    href={`/services/${slug}`}
+                    className="flex items-center justify-center gap-2 w-full bg-frexia-blue text-white font-bold text-sm py-3 rounded-md hover:bg-frexia-blue-hover active:scale-95 transition-all duration-300 mt-2"
+                  >
+                    Find Out More
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+                      <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                  </Link>
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>

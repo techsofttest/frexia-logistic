@@ -68,10 +68,11 @@ export default function Footer() {
         <div>
           <h4 className="font-heading font-bold text-sm text-frexia-blue tracking-wider uppercase mb-6 font-black">Quick Links</h4>
           <ul className="flex flex-col gap-3 text-sm text-frexia-dark font-bold">
-            <li><Link href="#" className="hover:text-frexia-blue transition-colors">About Us</Link></li>
-            <li><Link href="#" className="hover:text-frexia-blue transition-colors">Careers</Link></li>
-            <li><Link href="#" className="hover:text-frexia-blue transition-colors">Contact Support</Link></li>
-            <li><Link href="#" className="hover:text-frexia-blue transition-colors">Track Cargo</Link></li>
+            <li><Link href="/about-us" className="hover:text-frexia-blue transition-colors">About Us</Link></li>
+            <li><Link href="/careers" className="hover:text-frexia-blue transition-colors">Careers</Link></li>
+            <li><Link href="/faq" className="hover:text-frexia-blue transition-colors">FAQ</Link></li>
+            <li><Link href="/contact-us" className="hover:text-frexia-blue transition-colors">Contact Support</Link></li>
+            <li><Link href="/blog" className="hover:text-frexia-blue transition-colors">Blogs</Link></li>
           </ul>
         </div>
       </div>
@@ -80,11 +81,11 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto border-t border-frexia-blue/20 pt-8 flex flex-col md:flex-row justify-between items-center text-xs font-bold text-frexia-dark relative z-10">
         <div>&copy; {new Date().getFullYear()} FREXIA LOGISTIC LLC. All rights reserved.</div>
         <div className="flex gap-6 mt-4 md:mt-0">
-          <Link href="#" className="hover:text-frexia-blue transition-colors">PRIVACY POLICY</Link>
+          <Link href="/privacy-policy" className="hover:text-frexia-blue transition-colors">PRIVACY POLICY</Link>
           <span>|</span>
-          <Link href="#" className="hover:text-frexia-blue transition-colors">TERMS OF SERVICE</Link>
+          <Link href="/terms-of-service" className="hover:text-frexia-blue transition-colors">TERMS OF SERVICE</Link>
           <span>|</span>
-          <Link href="#" className="hover:text-frexia-blue transition-colors">SECURITY</Link>
+          <Link href="/security" className="hover:text-frexia-blue transition-colors">SECURITY</Link>
         </div>
       </div>
     </footer>

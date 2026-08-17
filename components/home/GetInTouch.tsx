@@ -48,12 +48,12 @@ export default function GetInTouch() {
                 value={formData.name}
                 onChange={handleChange}
                 placeholder="John Smith"
-                className="bg-white/10 border border-white/20 rounded-md px-4 py-3 text-white placeholder-white/40 text-sm focus:outline-none focus:border-white/60 focus:bg-white/15 transition-colors"
+                className="bg-white/10 border border-white/60 rounded-md px-4 py-3 text-white placeholder-white/40 text-sm focus:outline-none focus:border-white/60 focus:bg-white/15 transition-colors"
                 required
               />
             </div>
             <div className="flex flex-col gap-1.5">
-              <label htmlFor="contact-email" className="text-orange-200 text-xs font-semibold uppercase tracking-wide">Email Address</label>
+              <label htmlFor="contact-email" className="text-white text-xs font-semibold uppercase tracking-wide">Email Address</label>
               <input
                 id="contact-email"
                 name="email"
@@ -61,7 +61,7 @@ export default function GetInTouch() {
                 value={formData.email}
                 onChange={handleChange}
                 placeholder="john@company.com"
-                className="bg-white/10 border border-white/20 rounded-md px-4 py-3 text-white placeholder-white/40 text-sm focus:outline-none focus:border-white/60 focus:bg-white/15 transition-colors"
+                className="bg-white/10 border border-white/60 rounded-md px-4 py-3 text-white placeholder-white/40 text-sm focus:outline-none focus:border-white/60 focus:bg-white/15 transition-colors"
                 required
               />
             </div>
@@ -69,7 +69,7 @@ export default function GetInTouch() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="flex flex-col gap-1.5">
-              <label htmlFor="contact-phone" className="text-orange-200 text-xs font-semibold uppercase tracking-wide">Phone Number</label>
+              <label htmlFor="contact-phone" className="text-white text-xs font-semibold uppercase tracking-wide">Phone Number</label>
               <input
                 id="contact-phone"
                 name="phone"
@@ -77,17 +77,17 @@ export default function GetInTouch() {
                 value={formData.phone}
                 onChange={handleChange}
                 placeholder="+971 55 000 0000"
-                className="bg-white/10 border border-white/20 rounded-md px-4 py-3 text-white placeholder-white/40 text-sm focus:outline-none focus:border-white/60 focus:bg-white/15 transition-colors"
+                className="bg-white/10 border border-white/60 rounded-md px-4 py-3 text-white placeholder-white/40 text-sm focus:outline-none focus:border-white/60 focus:bg-white/15 transition-colors"
               />
             </div>
             <div className="flex flex-col gap-1.5">
-              <label htmlFor="contact-service" className="text-orange-200 text-xs font-semibold uppercase tracking-wide">Service Type</label>
+              <label htmlFor="contact-service" className="text-white text-xs font-semibold uppercase tracking-wide">Service Type</label>
               <select
                 id="contact-service"
                 name="service"
                 value={formData.service}
                 onChange={handleChange}
-                className="bg-white/10 border border-white/20 rounded-md px-4 py-3 text-white text-sm focus:outline-none focus:border-white/60 focus:bg-white/15 transition-colors appearance-none cursor-pointer"
+                className="bg-white/10 border border-white/60 rounded-md px-4 py-3 text-white text-sm focus:outline-none focus:border-white/60 focus:bg-white/15 transition-colors appearance-none cursor-pointer"
               >
                 <option value="" className="bg-frexia-blue">Select a service</option>
                 <option value="air" className="bg-frexia-blue">Air Freight</option>
@@ -100,7 +100,7 @@ export default function GetInTouch() {
           </div>
 
           <div className="flex flex-col gap-1.5">
-            <label htmlFor="contact-message" className="text-orange-200 text-xs font-semibold uppercase tracking-wide">Message / Cargo Details</label>
+            <label htmlFor="contact-message" className="text-white text-xs font-semibold uppercase tracking-wide">Message / Cargo Details</label>
             <textarea
               id="contact-message"
               name="message"
@@ -108,7 +108,7 @@ export default function GetInTouch() {
               onChange={handleChange}
               rows={4}
               placeholder="Describe your shipment requirements..."
-              className="bg-white/10 border border-white/20 rounded-md px-4 py-3 text-white placeholder-white/40 text-sm focus:outline-none focus:border-white/60 focus:bg-white/15 transition-colors resize-none"
+              className="bg-white/10 border border-white/60 rounded-md px-4 py-3 text-white placeholder-white/40 text-sm focus:outline-none focus:border-white/60 focus:bg-white/15 transition-colors resize-none"
             />
           </div>
 

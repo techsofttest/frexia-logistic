@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { Inter, Montserrat } from "next/font/google";
 import "./globals.css";
-import Footer from "./components/global/Footer";
-import Navigation from "./components/global/Navigation";
-import ContactIsland from "./components/global/ContactIsland";
-import LoadingScreen from "./components/global/LoadingScreen";
+import Footer from "@/components/global/Footer";
+import Navigation from "@/components/global/Navigation";
+import ContactIsland from "@/components/global/ContactIsland";
+import LoadingScreen from "@/components/global/LoadingScreen";
 
 const inter = Inter({
   variable: "--font-inter",
