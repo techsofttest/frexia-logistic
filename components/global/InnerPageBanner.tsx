@@ -24,7 +24,7 @@ export default function InnerPageBanner({
   ctaHref = "#contact",
 }: InnerPageBannerProps) {
   return (
-    <section className="relative w-full h-[80vh] flex items-stretch overflow-hidden bg-frexia-dark">
+    <section className="relative w-full min-h-[55vh] sm:min-h-[65vh] md:h-[80vh] flex items-stretch overflow-hidden bg-frexia-dark">
       {/* ── Background image with dark gradient overlay ── */}
       <div className="absolute inset-0 z-0">
         <Image
@@ -40,7 +40,7 @@ export default function InnerPageBanner({
       </div>
 
       {/* ── Main content ── */}
-      <div className="relative z-20 w-full max-w-7xl mx-auto px-16 md:px-24 flex items-center justify-start pt-32 pb-20 min-h-[92vh]">
+      <div className="relative z-20 w-full max-w-7xl mx-auto px-6 sm:px-12 md:px-16 lg:px-24 flex items-center justify-start pt-24 sm:pt-28 md:pt-32 pb-14 sm:pb-20 min-h-[50vh] sm:min-h-[65vh] md:min-h-[80vh]">
         <div className="w-full md:w-3/5 flex flex-col gap-6 justify-center">
 
           {/* Headline */}

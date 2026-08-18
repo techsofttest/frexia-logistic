@@ -5,7 +5,7 @@ import Link from "next/link";
 
 export default function TrackingTech() {
   return (
-    <section className="bg-frexia-orange w-full py-20 px-16 md:px-24 overflow-hidden">
+    <section className="bg-frexia-orange w-full py-20 px-6 sm:px-12 md:px-16 lg:px-24 overflow-hidden">
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
         {/* Left: screen mockup (Rent Co. Inspired Dashboard) */}
         <div className="w-full md:w-[50%] max-w-[580px] relative min-h-[380px] bg-slate-100 rounded-3xl shadow-2xl flex flex-col overflow-hidden border border-white/50 [transform:perspective(1000px)_rotateY(-12deg)_rotateX(6deg)_rotateZ(-2deg)] hover:[transform:none] transition-all duration-500 ease-out origin-center shrink-0">

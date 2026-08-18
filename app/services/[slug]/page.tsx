@@ -40,7 +40,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
     <main className="flex flex-col min-h-screen w-full bg-white font-sans">
       <ServiceHeaderBanner title={service.name} />
 
-      <section className="w-full py-20 px-16 md:px-24 bg-white text-frexia-dark">
+      <section className="w-full py-20 px-6 sm:px-12 md:px-16 lg:px-24 bg-white text-frexia-dark">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           <ServiceContentBody service={service} />
           <ServiceSidebar currentSlug={service.slug} allServices={allServices} />

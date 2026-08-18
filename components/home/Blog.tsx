@@ -6,7 +6,7 @@ export default function Blog() {
   const articles = blogPosts;
 
   return (
-    <section className="bg-gray-50 text-frexia-dark w-full py-20 px-16 md:px-24">
+    <section className="bg-gray-50 text-frexia-dark w-full py-20 px-6 sm:px-12 md:px-16 lg:px-24">
       <div className="max-w-7xl mx-auto">
         <span className="text-slate-500 text-xs font-bold tracking-widest uppercase mb-3 block">Updates</span>
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">

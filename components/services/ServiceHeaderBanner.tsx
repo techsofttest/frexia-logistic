@@ -13,7 +13,7 @@ export default function ServiceHeaderBanner({
   categoryName = "Services",
 }: ServiceHeaderBannerProps) {
   return (
-    <section className="w-full bg-frexia-blue text-white pt-48 pb-16 px-16 md:px-24 relative overflow-hidden">
+    <section className="w-full bg-frexia-blue text-white pt-48 pb-16 px-6 sm:px-12 md:px-16 lg:px-24 relative overflow-hidden">
       <div className="max-w-7xl mx-auto flex flex-col gap-4 relative z-10">
         {/* Breadcrumb Navigation */}
         <motion.nav

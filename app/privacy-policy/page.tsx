@@ -21,7 +21,7 @@ export default function PrivacyPolicyPage() {
             />
 
             {/* 2. Privacy Policy Content */}
-            <section className="w-full bg-white text-frexia-dark py-20 px-8 md:px-24">
+            <section className="w-full bg-white text-frexia-dark py-20 px-6 sm:px-12 md:px-16 lg:px-24">
                 <div className="max-w-4xl mx-auto flex flex-col gap-8 prose lg:prose-lg">
                     <h2>Privacy Policy</h2>
                     <p>

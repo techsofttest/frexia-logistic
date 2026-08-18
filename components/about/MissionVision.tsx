@@ -26,36 +26,38 @@ export default function MissionVision() {
   ];
 
   return (
-    <section className="w-full bg-frexia-blue text-white py-24 px-16 md:px-24 relative overflow-hidden">
+    <section className="w-full bg-frexia-blue text-white py-14 sm:py-20 md:py-24 px-6 sm:px-12 md:px-16 lg:px-24 relative overflow-hidden">
       {/* Background glow graphics */}
       <div className="absolute -top-24 -left-24 w-96 h-96 bg-white/10 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute -bottom-24 -right-24 w-96 h-96 bg-white/10 rounded-full blur-3xl pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto flex flex-col gap-16 relative z-10">
+      <div className="max-w-7xl mx-auto flex flex-col gap-10 sm:gap-16 relative z-10">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto">
-          <span className="text-white/80 text-xs font-bold tracking-widest uppercase mb-3 block">
+          <span className="text-white/80 text-xs font-bold tracking-widest uppercase mb-2 sm:mb-3 block">
             Guiding Principles
           </span>
-          <h2 className="font-heading font-bold text-4xl md:text-5xl uppercase tracking-tight leading-none mb-4 text-white">
+          <h2 className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl uppercase tracking-tight leading-tight sm:leading-none mb-3 sm:mb-4 text-white">
             Our Mission <span className="font-normal text-white/90">&amp; Vision</span>
           </h2>
         </div>
 
         {/* 2 Card Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
           {points.map((point) => (
             <div
               key={point.title}
-              className="bg-white rounded-3xl p-10 flex flex-col gap-6 shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 group"
+              className="bg-white rounded-2xl sm:rounded-3xl p-6 sm:p-10 flex flex-col gap-4 sm:gap-6 shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 group"
             >
-              <div className="w-16 h-16 rounded-2xl bg-frexia-blue-light text-frexia-blue flex items-center justify-center shrink-0 shadow-sm group-hover:bg-frexia-blue group-hover:text-white transition-all duration-300">
-                {point.icon}
+              <div className="w-12 h-12 sm:w-16 sm:h-16 rounded-xl sm:rounded-2xl bg-frexia-blue-light text-frexia-blue flex items-center justify-center shrink-0 shadow-sm group-hover:bg-frexia-blue group-hover:text-white transition-all duration-300">
+                <div className="scale-75 sm:scale-100 flex items-center justify-center">
+                  {point.icon}
+                </div>
               </div>
               <div>
-                <span className="text-frexia-blue text-xs font-bold uppercase tracking-widest block mb-2">{point.title}</span>
-                <h3 className="font-heading font-bold text-3xl text-slate-800 mb-4">{point.subtitle}</h3>
-                <p className="text-gray-700 text-base leading-relaxed font-normal">{point.text}</p>
+                <span className="text-frexia-blue text-xs font-bold uppercase tracking-widest block mb-1.5 sm:mb-2">{point.title}</span>
+                <h3 className="font-heading font-bold text-xl sm:text-3xl text-slate-800 mb-2.5 sm:mb-4 leading-snug">{point.subtitle}</h3>
+                <p className="text-gray-700 text-sm sm:text-base leading-relaxed font-normal">{point.text}</p>
               </div>
             </div>
           ))}

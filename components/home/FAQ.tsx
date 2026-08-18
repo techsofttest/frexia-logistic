@@ -38,7 +38,7 @@ export default function FAQ() {
   };
 
   return (
-    <section className="bg-white text-frexia-dark w-full py-20 px-16 md:px-24">
+    <section className="bg-white text-frexia-dark w-full py-20 px-6 sm:px-12 md:px-16 lg:px-24">
       <div className="max-w-4xl mx-auto flex flex-col gap-12">
         {/* Centered Section Header */}
         {/* <div className="text-center max-w-2xl mx-auto flex flex-col items-center">

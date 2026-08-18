@@ -35,7 +35,7 @@ export default function IndustriesServe() {
       src: "/industries-img/Manufacturing.png",
       alt: "Manufacturing",
       title: "Manufacturing",
-      desc: "Continuous manufacturing depends on a reliable flow of raw materials and the timely distribution of finished goods. At Frexia Logistic, we design tailored supply chain solutions that connect road freight, ocean shipping, and bonded warehousing to keep your operations running efficiently. Our integrated approach helps optimize inventory flow, improve plant throughput, and minimize",
+      desc: "Continuous manufacturing depends on a reliable flow of raw materials and the timely distribution of finished goods. At Frexia Logistic, we design tailored supply chain solutions that connect road freight, ocean shipping, and bonded warehousing to keep your operations running efficiently. Our integrated approach helps optimize inventory flow, improve plant throughput, and minimize downtime.",
     },
     {
       src: "/industries-img/Automotive.png",
@@ -71,19 +71,19 @@ export default function IndustriesServe() {
   }, [slides.length]);
 
   return (
-    <section className="bg-frexia-blue text-white w-full py-20 px-16 md:px-24">
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
+    <section className="bg-frexia-blue text-white w-full py-16 sm:py-20 px-6 sm:px-12 md:px-16 lg:px-24">
+      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12 md:gap-16">
         {/* Left: image carousel */}
-        <div className="w-full md:w-1/2 relative h-[400px] flex items-center justify-center">
+        <div className="w-full md:w-1/2 relative h-[300px] sm:h-[350px] md:h-[400px] flex items-center justify-center">
           {/* Circular glow behind image */}
-          <div className="absolute w-[360px] h-[360px] rounded-full bg-white/10 blur-2xl pointer-events-none" />
+          <div className="absolute w-[300px] h-[300px] md:w-[360px] md:h-[360px] rounded-full bg-white/10 blur-2xl pointer-events-none" />
           {slides.map((slide, idx) => (
             <div
               key={slide.src}
               className={`absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out flex items-center justify-center ${idx === currentSlide ? "opacity-100 z-10" : "opacity-0 z-0"
                 }`}
             >
-              <div className="relative w-full h-full max-w-[380px] max-h-[380px]">
+              <div className="relative w-full h-full max-w-[280px] max-h-[280px] sm:max-w-[340px] sm:max-h-[340px] md:max-w-[380px] md:max-h-[380px]">
                 <Image
                   src={slide.src}
                   alt={slide.alt}
@@ -98,20 +98,20 @@ export default function IndustriesServe() {
         </div>
 
         {/* Right: text */}
-        <div className="w-full md:w-1/2 flex flex-col gap-6">
-          <span className="text-white text-xs font-bold tracking-widest uppercase">Industries We Serve</span>
+        <div className="w-full md:w-1/2 flex flex-col gap-6 text-center md:text-left">
+          <span className="text-white/90 text-xs font-bold tracking-widest uppercase">Industries We Serve</span>
 
-          <div className="min-h-[180px] flex flex-col justify-start">
-            <h2 className="font-heading font-bold text-4xl md:text-5xl text-white leading-tight mb-4">
+          <div className="min-h-[200px] sm:min-h-[180px] flex flex-col justify-start">
+            <h2 className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl text-white leading-tight mb-4">
               {slides[currentSlide].title}
             </h2>
-            <p className="text-white text-lg leading-relaxed">
+            <p className="text-white/90 text-base sm:text-lg leading-relaxed line-clamp-3">
               {slides[currentSlide].desc}
             </p>
           </div>
 
           {/* Navigation */}
-          <div className="flex items-center gap-5 pt-4 border-t border-white/20">
+          <div className="flex flex-col-reverse sm:flex-row items-center gap-6 sm:gap-5 pt-6 border-t border-white/20">
             {/* Dots */}
             <div className="flex gap-2 flex-1 flex-wrap">
               {slides.map((_, idx) => (
@@ -129,7 +129,7 @@ export default function IndustriesServe() {
             <div className="flex gap-3">
               <button
                 onClick={() => setCurrentSlide((prev) => (prev - 1 + slides.length) % slides.length)}
-                className="w-12 h-12 rounded-full border-2 border-white/30 flex items-center justify-center hover:bg-white/10 hover:border-white transition-all duration-300 cursor-pointer"
+                className="w-11 h-11 sm:w-12 sm:h-12 rounded-full border-2 border-white/30 flex items-center justify-center hover:bg-white/10 hover:border-white transition-all duration-300 cursor-pointer"
                 aria-label="Previous"
               >
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
@@ -138,7 +138,7 @@ export default function IndustriesServe() {
               </button>
               <button
                 onClick={() => setCurrentSlide((prev) => (prev + 1) % slides.length)}
-                className="w-12 h-12 rounded-full bg-white text-frexia-blue flex items-center justify-center hover:bg-orange-50 transition-all duration-300 cursor-pointer"
+                className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-white text-frexia-blue flex items-center justify-center hover:bg-orange-50 transition-all duration-300 cursor-pointer"
                 aria-label="Next"
               >
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">

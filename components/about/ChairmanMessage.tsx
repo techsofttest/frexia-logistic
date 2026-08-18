@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export default function ChairmanMessage() {
   return (
-    <section className="w-full bg-white text-frexia-dark py-20 px-16 md:px-24 border-b border-gray-100">
+    <section className="w-full bg-white text-frexia-dark py-20 px-6 sm:px-12 md:px-16 lg:px-24 border-b border-gray-100">
       <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-16">
         {/* Left image of Chairman / Leadership with brand color gradient circle */}
         <div className="w-full lg:w-5/12 relative flex items-center justify-center">

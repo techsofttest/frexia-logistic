@@ -3,11 +3,23 @@
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 export default function Navigation() {
   const [isVisible, setIsVisible] = useState(true);
   const [lastScrollY, setLastScrollY] = useState(0);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
+  const [mobileIndustriesOpen, setMobileIndustriesOpen] = useState(false);
 
+  const pathname = usePathname();
+
+  // Close mobile drawer on route change
+  useEffect(() => {
+    setMobileMenuOpen(false);
+  }, [pathname]);
+
+  // Handle scroll hiding
   useEffect(() => {
     const handleScroll = () => {
       const currentScrollY = window.scrollY;
@@ -24,22 +36,23 @@ export default function Navigation() {
 
   return (
     <div
-      className={`fixed top-0 left-0 right-0 z-50 transition-transform duration-300 ease-in-out ${isVisible ? "translate-y-0" : "-translate-y-full"
-        }`}
+      className={`fixed top-0 left-0 right-0 z-50 transition-transform duration-300 ease-in-out ${
+        isVisible ? "translate-y-0" : "-translate-y-full"
+      }`}
     >
       {/* Top blue strip */}
-      <div className="w-full bg-frexia-blue text-white py-2 px-16 md:px-24 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs font-semibold border-b border-white/10">
+      <div className="w-full bg-frexia-blue text-white py-2 px-4 sm:px-8 md:px-16 lg:px-24 flex items-center justify-between gap-2 text-xs font-semibold border-b border-white/10">
         {/* Left: Contact Info */}
-        <div className="flex flex-wrap items-center justify-center sm:justify-start gap-4 md:gap-6">
-          <div className="flex items-center gap-1.5">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+        <div className="flex items-center gap-4 md:gap-6 overflow-hidden">
+          <div className="flex items-center gap-1.5 truncate">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" className="shrink-0">
               <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
               <polyline points="9 22 9 12 15 12 15 22" />
             </svg>
-            <span>OF13-760, 13th Floor, Royal Palm Business Center, Oud Metha, Dubai, United Arab Emirates</span>
+            <span className="truncate">Royal Palm Business Center, Oud Metha, Dubai, UAE</span>
           </div>
-          <div className="hidden md:flex items-center gap-1.5">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+          <div className="hidden md:flex items-center gap-1.5 shrink-0">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" className="shrink-0">
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
               <polyline points="22,6 12,13 2,6" />
             </svg>
@@ -50,7 +63,7 @@ export default function Navigation() {
         </div>
 
         {/* Right: Social Icons */}
-        <div className="flex items-center gap-4 border-l border-white/20 pl-4">
+        <div className="flex items-center gap-3 border-l border-white/20 pl-3 shrink-0">
           <a href="#" className="hover:opacity-80 transition-opacity">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
               <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
@@ -64,17 +77,28 @@ export default function Navigation() {
         </div>
       </div>
 
-      {/* Main navigation */}
-      <nav
-        className="w-full flex items-center justify-between px-16 md:px-24 py-4 bg-white text-frexia-dark shadow-sm"
-      >
-        <Link href="/" className="font-heading">
-          <Image src="/logo/logo.png" alt="logo" width={180} height={80} style={{ width: "auto", height: "60px" }} priority />
+      {/* Main Navigation Bar */}
+      <nav className="w-full flex items-center justify-between px-4 sm:px-8 md:px-16 lg:px-24 py-3 sm:py-4 bg-white text-frexia-dark shadow-sm">
+        {/* Logo */}
+        <Link href="/" className="font-heading shrink-0">
+          <Image
+            src="/logo/logo.png"
+            alt="Frexia Logistics Logo"
+            width={180}
+            height={80}
+            className="w-auto h-11 sm:h-14 md:h-16"
+            priority
+          />
         </Link>
 
-        <div className="hidden lg:flex gap-8 items-center font-bold text-base tracking-wide">
-          <Link href="/" className="hover:text-frexia-blue transition-colors">Home</Link>
-          <Link href="/about-us" className="hover:text-frexia-blue transition-colors">About Us</Link>
+        {/* Desktop Navigation Links (Visible on lg screens 1024px+) */}
+        <div className="hidden lg:flex gap-7 xl:gap-9 items-center font-bold text-base tracking-wide">
+          <Link href="/" className="hover:text-frexia-blue transition-colors">
+            Home
+          </Link>
+          <Link href="/about-us" className="hover:text-frexia-blue transition-colors">
+            About Us
+          </Link>
 
           {/* Services Dropdown */}
           <div className="relative group py-2">
@@ -93,7 +117,7 @@ export default function Navigation() {
             </div>
           </div>
 
-          {/* Industries Link */}
+          {/* Industries Dropdown */}
           <div className="relative group py-2">
             <Link href="/industries" className="flex items-center gap-1 hover:text-frexia-blue transition-colors cursor-pointer">
               Industries
@@ -114,34 +138,182 @@ export default function Navigation() {
             </div>
           </div>
 
-          <Link href="/careers" className="hover:text-frexia-blue transition-colors">Careers</Link>
-          <Link href="/contact-us" className="hover:text-frexia-blue transition-colors">Contact Us</Link>
+          <Link href="/careers" className="hover:text-frexia-blue transition-colors">
+            Careers
+          </Link>
+          <Link href="/contact-us" className="hover:text-frexia-blue transition-colors">
+            Contact Us
+          </Link>
         </div>
 
-        <div className="flex items-center gap-6">
-          <div className="hidden sm:flex items-center gap-3">
-            {/* Blue circular icon container */}
+        {/* Right Action: Call Hotline & Mobile Hamburger */}
+        <div className="flex items-center gap-3 sm:gap-4">
+          <div className="hidden sm:flex items-center gap-2.5">
             <a
               href="tel:+97142244022"
-              className="w-12 h-12 rounded-full bg-frexia-blue text-white flex items-center justify-center hover:bg-frexia-blue-hover active:scale-95 transition-all duration-300 animate-pulse-ring"
+              className="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-frexia-blue text-white flex items-center justify-center hover:bg-frexia-blue-hover active:scale-95 transition-all duration-300 animate-pulse-ring shrink-0"
+              aria-label="Call Hotline"
             >
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" className="animate-shake-bell">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" className="animate-shake-bell">
                 <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
               </svg>
             </a>
-            {/* Double line text block */}
-            <div className="flex flex-col text-left leading-tight">
-              <span className="text-gray-900 text-sm font-bold font-heading">Hotline</span>
+            <div className="hidden md:flex flex-col text-left leading-tight">
+              <span className="text-gray-900 text-xs font-bold font-heading">Hotline</span>
               <a
                 href="tel:+97142244022"
-                className="text-slate-700 text-base font-bold hover:underline transition-colors mt-0.5"
+                className="text-slate-700 text-sm xl:text-base font-bold hover:underline transition-colors mt-0.5 whitespace-nowrap"
               >
                 +971 422 440 22
               </a>
             </div>
           </div>
+
+          {/* Mobile Hamburger Toggle Button (Visible on screens < 1024px) */}
+          <button
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            className="lg:hidden p-2 rounded-xl text-slate-800 hover:bg-gray-100 focus:outline-none transition-colors"
+            aria-label="Toggle Menu"
+          >
+            {mobileMenuOpen ? (
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+                <path d="M18 6L6 18M6 6l12 12" />
+              </svg>
+            ) : (
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+                <line x1="3" y1="6" x2="21" y2="6" />
+                <line x1="3" y1="12" x2="21" y2="12" />
+                <line x1="3" y1="18" x2="21" y2="18" />
+              </svg>
+            )}
+          </button>
         </div>
       </nav>
+
+      {/* Mobile Drawer Overlay & Slide-down Menu */}
+      {mobileMenuOpen && (
+        <div className="lg:hidden bg-white border-b border-gray-200 shadow-2xl px-6 py-6 flex flex-col gap-4 max-h-[85vh] overflow-y-auto">
+          <Link
+            href="/"
+            onClick={() => setMobileMenuOpen(false)}
+            className="font-bold text-slate-800 hover:text-frexia-blue py-2 border-b border-gray-100 text-base"
+          >
+            Home
+          </Link>
+          <Link
+            href="/about-us"
+            onClick={() => setMobileMenuOpen(false)}
+            className="font-bold text-slate-800 hover:text-frexia-blue py-2 border-b border-gray-100 text-base"
+          >
+            About Us
+          </Link>
+
+          {/* Mobile Services Accordion */}
+          <div className="border-b border-gray-100 py-2">
+            <div className="flex items-center justify-between">
+              <Link
+                href="/services"
+                onClick={() => setMobileMenuOpen(false)}
+                className="font-bold text-slate-800 hover:text-frexia-blue text-base"
+              >
+                Services
+              </Link>
+              <button
+                onClick={() => setMobileServicesOpen(!mobileServicesOpen)}
+                className="p-1 text-slate-500 hover:text-frexia-blue focus:outline-none"
+              >
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.5"
+                  className={`transition-transform duration-200 ${mobileServicesOpen ? "rotate-180" : ""}`}
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+            </div>
+            {mobileServicesOpen && (
+              <div className="pl-4 pt-3 pb-1 flex flex-col gap-2.5 text-sm font-semibold text-gray-600">
+                <Link href="/services/air-freight" onClick={() => setMobileMenuOpen(false)} className="hover:text-frexia-blue">Air Freight</Link>
+                <Link href="/services/sea-freight" onClick={() => setMobileMenuOpen(false)} className="hover:text-frexia-blue">Sea Freight (FCL/LCL)</Link>
+                <Link href="/services/land-transport" onClick={() => setMobileMenuOpen(false)} className="hover:text-frexia-blue">Land Transport</Link>
+                <Link href="/services/customs-clearance" onClick={() => setMobileMenuOpen(false)} className="hover:text-frexia-blue">Customs Clearance</Link>
+                <Link href="/services/cross-trade" onClick={() => setMobileMenuOpen(false)} className="hover:text-frexia-blue">Cross Trade Logistics</Link>
+              </div>
+            )}
+          </div>
+
+          {/* Mobile Industries Accordion */}
+          <div className="border-b border-gray-100 py-2">
+            <div className="flex items-center justify-between">
+              <Link
+                href="/industries"
+                onClick={() => setMobileMenuOpen(false)}
+                className="font-bold text-slate-800 hover:text-frexia-blue text-base"
+              >
+                Industries
+              </Link>
+              <button
+                onClick={() => setMobileIndustriesOpen(!mobileIndustriesOpen)}
+                className="p-1 text-slate-500 hover:text-frexia-blue focus:outline-none"
+              >
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.5"
+                  className={`transition-transform duration-200 ${mobileIndustriesOpen ? "rotate-180" : ""}`}
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+            </div>
+            {mobileIndustriesOpen && (
+              <div className="pl-4 pt-3 pb-1 flex flex-col gap-2.5 text-sm font-semibold text-gray-600">
+                <Link href="/industries/aircraft-spare-aog" onClick={() => setMobileMenuOpen(false)} className="hover:text-frexia-blue">Aircraft Spare &amp; AOG</Link>
+                <Link href="/industries/healthcare-pharmaceuticals" onClick={() => setMobileMenuOpen(false)} className="hover:text-frexia-blue">Healthcare &amp; Pharmaceuticals</Link>
+                <Link href="/industries/oil-gas" onClick={() => setMobileMenuOpen(false)} className="hover:text-frexia-blue">Oil &amp; Gas</Link>
+                <Link href="/industries/technology-manufacturing" onClick={() => setMobileMenuOpen(false)} className="hover:text-frexia-blue">Technology &amp; Manufacturing</Link>
+                <Link href="/industries/manufacturing" onClick={() => setMobileMenuOpen(false)} className="hover:text-frexia-blue">Manufacturing</Link>
+                <Link href="/industries/automotive" onClick={() => setMobileMenuOpen(false)} className="hover:text-frexia-blue">Automotive</Link>
+                <Link href="/industries/construction" onClick={() => setMobileMenuOpen(false)} className="hover:text-frexia-blue">Construction</Link>
+                <Link href="/industries/food-beverage" onClick={() => setMobileMenuOpen(false)} className="hover:text-frexia-blue">Food &amp; Beverage</Link>
+                <Link href="/industries/dangerous-goods" onClick={() => setMobileMenuOpen(false)} className="hover:text-frexia-blue">Dangerous Goods</Link>
+              </div>
+            )}
+          </div>
+
+          <Link
+            href="/careers"
+            onClick={() => setMobileMenuOpen(false)}
+            className="font-bold text-slate-800 hover:text-frexia-blue py-2 border-b border-gray-100 text-base"
+          >
+            Careers
+          </Link>
+          <Link
+            href="/contact-us"
+            onClick={() => setMobileMenuOpen(false)}
+            className="font-bold text-slate-800 hover:text-frexia-blue py-2 border-b border-gray-100 text-base"
+          >
+            Contact Us
+          </Link>
+
+          <a
+            href="tel:+97142244022"
+            className="mt-2 flex items-center justify-center gap-2 bg-frexia-blue text-white font-bold text-sm py-3.5 rounded-xl shadow-md"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            Call Hotline: +971 422 440 22
+          </a>
+        </div>
+      )}
     </div>
   );
 }

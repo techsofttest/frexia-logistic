@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function ContactInfoSection() {
   return (
-    <section className="w-full bg-white py-20 px-16 md:px-24">
+    <section className="w-full bg-white py-20 px-6 sm:px-12 md:px-16 lg:px-24">
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <div className="relative w-full h-80 lg:h-full rounded-2xl overflow-hidden">
           <Image

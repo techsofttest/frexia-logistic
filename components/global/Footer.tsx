@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export default function Footer() {
   return (
-    <footer className="bg-white text-frexia-dark w-full pt-28 pb-20 px-16 md:px-24 relative z-10 overflow-hidden">
+    <footer className="bg-white text-frexia-dark w-full pt-28 pb-20 px-6 sm:px-12 md:px-16 lg:px-24 relative z-10 overflow-hidden">
       {/* Brand name faded background fill */}
       <div className="absolute right-0 bottom-0 select-none pointer-events-none z-0 translate-y-1/4 translate-x-10 opacity-15">
         <h1 className="font-heading font-black text-[180px] md:text-[300px] leading-none tracking-tighter text-frexia-blue uppercase whitespace-nowrap">
@@ -11,7 +11,7 @@ export default function Footer() {
         </h1>
       </div>
 
-      <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-12 mb-16 relative z-10">
+      <div className="max-w-7xl mx-auto grid grid-cols-2 sm:grid-cols-2 md:grid-cols-5 gap-12 mb-16 relative z-10">
         {/* Column 1: Company Logo & Info */}
         <div className="flex flex-col gap-4">
           <div className="font-heading font-semibold text-2xl tracking-tighter">

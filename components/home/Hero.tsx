@@ -83,7 +83,7 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative w-full min-h-[92vh] flex items-stretch overflow-hidden bg-frexia-dark">
+    <section className="relative w-full min-h-[60vh] sm:min-h-[75vh] md:min-h-[92vh] flex items-stretch overflow-hidden bg-frexia-dark">
       {/* ── Background image (crossfade) ── */}
       <AnimatePresence initial={false}>
         <motion.div
@@ -107,22 +107,22 @@ export default function Hero() {
         </motion.div>
       </AnimatePresence>
 
-      {/* ── LEFT arrow ── */}
+      {/* ── LEFT arrow (Bottom-right on Mobile, Left-centered on Desktop) ── */}
       <button
         onClick={prev}
         aria-label="Previous slide"
-        className="absolute left-4 md:left-6 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full  backdrop-blur-sm bg-white/10 border border-white/10 text-white hover:text-frexia-blue flex items-center justify-center hover:bg-white transition-all duration-300 cursor-pointer"
+        className="absolute bottom-6 right-20 md:right-auto md:left-4 lg:md:left-6 md:top-1/2 md:-translate-y-1/2 md:bottom-auto z-30 w-10 h-10 md:w-11 md:h-11 rounded-full backdrop-blur-sm bg-white/10 border border-white/10 text-white hover:text-frexia-blue flex items-center justify-center hover:bg-white transition-all duration-300 cursor-pointer"
       >
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
           <path d="M19 12H5M12 19l-7-7 7-7" />
         </svg>
       </button>
 
-      {/* ── RIGHT arrow ── */}
+      {/* ── RIGHT arrow (Bottom-right on Mobile, Right-centered on Desktop) ── */}
       <button
         onClick={next}
         aria-label="Next slide"
-        className="absolute right-4 md:right-6 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full  backdrop-blur-sm bg-white/10 border border-white/10 text-white hover:text-frexia-blue flex items-center justify-center bg-white/10 hover:bg-white transition-all duration-300 cursor-pointer"
+        className="absolute bottom-6 right-6 md:top-1/2 md:-translate-y-1/2 md:bottom-auto z-30 w-10 h-10 md:w-11 md:h-11 rounded-full backdrop-blur-sm bg-white/10 border border-white/10 text-white hover:text-frexia-blue flex items-center justify-center bg-white/10 hover:bg-white transition-all duration-300 cursor-pointer"
       >
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
           <path d="M5 12h14M12 5l7 7-7 7" />
@@ -130,7 +130,7 @@ export default function Hero() {
       </button>
 
       {/* ── Main content ── */}
-      <div className="relative z-20 w-full max-w-7xl mx-auto px-16 md:px-24 flex items-center justify-start pt-32 pb-20 min-h-[92vh]">
+      <div className="relative z-20 w-full max-w-7xl mx-auto px-6 sm:px-12 md:px-16 lg:px-24 flex items-center justify-start pt-24 sm:pt-28 md:pt-32 pb-16 sm:pb-20 min-h-[60vh] sm:min-h-[75vh] md:min-h-[92vh]">
         <div className="w-full md:w-3/5 flex flex-col gap-6 justify-center">
 
           {/* Headline */}

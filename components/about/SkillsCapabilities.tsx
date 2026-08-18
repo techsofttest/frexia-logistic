@@ -73,7 +73,7 @@ const skillsList = [
 
 export default function SkillsCapabilities() {
   return (
-    <section className="w-full bg-white text-frexia-dark py-20 px-16 md:px-24">
+    <section className="w-full bg-white text-frexia-dark py-20 px-6 sm:px-12 md:px-16 lg:px-24">
       <div className="max-w-7xl mx-auto">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <span className="text-slate-500 text-xs font-bold tracking-widest uppercase mb-3 block">

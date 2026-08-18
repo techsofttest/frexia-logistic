@@ -8,7 +8,7 @@ interface JobOpeningsListProps {
 
 export default function JobOpeningsList({ onApplyClick }: JobOpeningsListProps) {
   return (
-    <section className="w-full bg-gray-50 text-frexia-dark py-20 px-16 md:px-24">
+    <section className="w-full bg-gray-50 text-frexia-dark py-20 px-6 sm:px-12 md:px-16 lg:px-24">
       <div className="max-w-7xl mx-auto flex flex-col gap-12">
         <div className="text-center max-w-3xl mx-auto">
           <span className="text-frexia-blue text-xs font-bold tracking-widest uppercase mb-3 block">
