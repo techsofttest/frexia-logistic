@@ -24,7 +24,7 @@ const industriesGrid = [
   },
   {
     title: "Manufacturing",
-    desc: "Streamlining raw material flow and finished goods distribution with precise, just-in-time delivery schedules.",
+    desc: "Continuous manufacturing depends on a reliable flow of raw materials and the timely distribution of finished goods. At Frexia Logistic, we design tailored supply chain solutions that connect road freight, ocean shipping, and bonded warehousing to keep your operations running efficiently. Our integrated approach helps optimize inventory flow, improve plant throughput, and minimize downtime.",
     src: "/industries-img/Manufacturing.png",
   },
   {
@@ -87,10 +87,10 @@ export default function IndustriesGridSection() {
                   <h3 className="font-heading font-bold text-2xl text-frexia-dark group-hover:text-frexia-blue transition-colors">
                     <Link href={`/industries/${slug}`}>{item.title}</Link>
                   </h3>
-                  <p className="text-gray-700 text-base leading-relaxed flex-1">{item.desc}</p>
+                  <p className="text-gray-700 text-base leading-relaxed line-clamp-3">{item.desc}</p>
                   <Link
                     href={`/industries/${slug}`}
-                    className="flex items-center justify-center gap-2 w-full bg-frexia-blue text-white font-bold text-sm py-3 rounded-md hover:bg-frexia-blue-hover active:scale-95 transition-all duration-300 mt-2"
+                    className="flex items-center justify-center gap-2 w-full bg-frexia-blue text-white font-bold text-sm py-3 rounded-md hover:bg-frexia-blue-hover active:scale-95 transition-all duration-300 mt-auto"
                   >
                     Find Out More
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">

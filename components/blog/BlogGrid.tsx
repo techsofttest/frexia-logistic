@@ -42,7 +42,7 @@ export default function BlogGrid() {
                 <h3 className="font-heading font-bold text-xl text-slate-800 group-hover:text-frexia-blue transition-colors line-clamp-2">
                   <Link href={`/blog/${post.slug}`}>{post.title}</Link>
                 </h3>
-                <p className="text-gray-600 text-sm leading-relaxed flex-1 line-clamp-3">
+                <p className="text-gray-600 text-sm leading-relaxed line-clamp-3">
                   {post.excerpt}
                 </p>
                 <Link
