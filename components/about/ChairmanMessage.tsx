@@ -13,7 +13,7 @@ export default function ChairmanMessage() {
 
           <div className="relative h-[480px] w-full overflow-hidden z-10">
             <Image
-              src="/about-page/albin.png"
+              src="/about-page/albin3.png"
               alt="Chairman & CEO Message - Frexia Logistic"
               fill
               sizes="(max-width: 1024px) 100vw, 40vw"

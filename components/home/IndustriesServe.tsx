@@ -35,7 +35,7 @@ export default function IndustriesServe() {
       src: "/industries-img/Manufacturing.png",
       alt: "Manufacturing",
       title: "Manufacturing",
-      desc: "Streamlining raw material flow and finished goods distribution with precise, just-in-time delivery schedules.",
+      desc: "Continuous manufacturing depends on a reliable flow of raw materials and the timely distribution of finished goods. At Frexia Logistic, we design tailored supply chain solutions that connect road freight, ocean shipping, and bonded warehousing to keep your operations running efficiently. Our integrated approach helps optimize inventory flow, improve plant throughput, and minimize",
     },
     {
       src: "/industries-img/Automotive.png",
@@ -80,9 +80,8 @@ export default function IndustriesServe() {
           {slides.map((slide, idx) => (
             <div
               key={slide.src}
-              className={`absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out flex items-center justify-center ${
-                idx === currentSlide ? "opacity-100 z-10" : "opacity-0 z-0"
-              }`}
+              className={`absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out flex items-center justify-center ${idx === currentSlide ? "opacity-100 z-10" : "opacity-0 z-0"
+                }`}
             >
               <div className="relative w-full h-full max-w-[380px] max-h-[380px]">
                 <Image
@@ -119,9 +118,8 @@ export default function IndustriesServe() {
                 <button
                   key={idx}
                   onClick={() => setCurrentSlide(idx)}
-                  className={`h-1.5 rounded-full transition-all duration-300 cursor-pointer ${
-                    idx === currentSlide ? "bg-white w-7" : "w-1.5 bg-white/30 hover:bg-white/60"
-                  }`}
+                  className={`h-1.5 rounded-full transition-all duration-300 cursor-pointer ${idx === currentSlide ? "bg-white w-7" : "w-1.5 bg-white/30 hover:bg-white/60"
+                    }`}
                   aria-label={`Go to slide ${idx + 1}`}
                 />
               ))}
