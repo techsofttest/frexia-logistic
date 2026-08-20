@@ -142,7 +142,8 @@ export default function PrivacyPolicyPage() {
                         us:
                     </p>
                     <ul>
-                        <li>By email: info@frexia.live</li>
+                        <li>By email: Info@frexialogistics.com
+                        </li>
                         <li>By phone number: +971 55 10 82 212</li>
                     </ul>
                 </div>

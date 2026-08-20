@@ -15,7 +15,7 @@ export default function Footer() {
         {/* Column 1: Company Logo & Info */}
         <div className="flex flex-col gap-4">
           <div className="font-heading font-semibold text-2xl tracking-tighter">
-            <Image src="/logo/logo2.png" alt="logo" width={200} height={200} className="mb-2" style={{ width: "auto", height: "auto" }} />
+            <Image src="/logo/logo.png" alt="logo" width={200} height={200} className="mb-2" style={{ width: "auto", height: "auto" }} />
           </div>
           <p className="text-sm text-frexia-dark leading-relaxed font-medium">
             Your trusted global logistics partner delivering reliable, efficient, and custom-tailored supply chain and freight forwarding solutions worldwide.

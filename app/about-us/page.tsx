@@ -27,27 +27,27 @@ export default function AboutUsPage() {
       />
 
       {/* 2. Chairman & Executive Message */}
-      <ChairmanMessage />
+      {/* <ChairmanMessage /> */}
+
+      {/* 4. Core Values  */}
+      {/* <CoreValues /> */}
+
+      {/* 5. Skills & Capabilities */}
+      {/* <SkillsCapabilities /> */}
+
+      {/* 6. Why Choose Us  */}
+      <WhyChooseUs />
+
+      {/* 7. Global Reach*/}
+      <GlobalReach />
 
       {/* 3. Mission & Vision */}
       <MissionVision />
 
-      {/* 4. Core Values (Reused from Homepage) */}
-      <CoreValues />
-
-      {/* 5. Skills & Capabilities */}
-      <SkillsCapabilities />
-
-      {/* 6. Why Choose Us (Reused from Homepage) */}
-      <WhyChooseUs />
-
-      {/* 7. Global Reach (Reused from Homepage) */}
-      <GlobalReach />
-
-      {/* 8. Our Commitment (Reused from Homepage) */}
+      {/* 8. Our Commitment */}
       <OurCommitment />
 
-      {/* 9. Contact / Get In Touch (Reused from Homepage) */}
+      {/* 9. Contact / Get In Touch */}
       <GetInTouch />
     </main>
   );

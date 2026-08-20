@@ -166,7 +166,8 @@ export default function GetInTouch() {
               +971 55 10 82 212
             </a>
             <a
-              href="mailto:info@frexia.live"
+              href="mailto:Info@frexialogistics.com
+"
               className="flex items-center gap-3 text-white hover:text-white transition-colors text-sm font-medium"
             >
               <div className="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center">
@@ -174,7 +175,8 @@ export default function GetInTouch() {
                   <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /><polyline points="22,6 12,13 2,6" />
                 </svg>
               </div>
-              info@frexia.live
+              Info@frexialogistics.com
+
             </a>
           </div>
         </div>

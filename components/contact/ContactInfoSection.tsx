@@ -51,7 +51,7 @@ export default function ContactInfoSection() {
               </div>
               <div>
                 <h3 className="font-bold text-frexia-dark">Call Us</h3>
-                <a href="tel:+97142244022" className="text-gray-600 text-sm mt-1 hover:text-frexia-blue hover:underline">+971 422 440 22</a>
+                <a href="tel:+971551082212" className="text-gray-600 text-sm mt-1 hover:text-frexia-blue hover:underline">+971 55 108 2212</a>
               </div>
             </div>
           </div>
