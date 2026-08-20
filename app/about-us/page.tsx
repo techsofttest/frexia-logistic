@@ -29,9 +29,6 @@ export default function AboutUsPage() {
       {/* 2. Chairman & Executive Message */}
       {/* <ChairmanMessage /> */}
 
-      {/* 4. Core Values  */}
-      {/* <CoreValues /> */}
-
       {/* 5. Skills & Capabilities */}
       {/* <SkillsCapabilities /> */}
 
@@ -40,6 +37,9 @@ export default function AboutUsPage() {
 
       {/* 7. Global Reach*/}
       <GlobalReach />
+
+      {/* 4. Core Values  */}
+      <CoreValues />
 
       {/* 3. Mission & Vision */}
       <MissionVision />
